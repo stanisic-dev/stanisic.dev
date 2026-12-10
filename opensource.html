@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open source — Stanišić</title>
+<meta name="description" content="21 open-source projects on GitHub: 6 flagship apps with live demos (market-terminal, app-forge, self-healing-lab, quant-lab, chain-indexer, creative-forge), 12 tested libraries and 3 desktop apps with Windows downloads.">
+
+<meta name="theme-color" content="#060608">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gilroy-semibold-latinext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/gilroy-regular-latinext.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem('st-theme')||'dark'}catch(e){d.dataset.theme='dark'}d.classList.add('js');d.dataset.page='oss';var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,gl=false;try{var c=document.createElement('canvas');gl=!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){}if(rm)d.classList.add('rm');if(!gl)d.classList.add('no-gl');if(rm)d.classList.add('static')})()</script>
+<link rel="stylesheet" href="style.min.css?v=7">
+<link rel="stylesheet" href="r5.css?v=7">
+<link rel="stylesheet" href="r7.min.css?v=1">
+<link rel="stylesheet" href="r8.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top" data-top>
+  <a class="brand" href="index.html" aria-label="Stanišić, home">
+    <svg class="brand-mark2" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg>
+    <span class="brand-word">Stanišić</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="work.html" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg>Work</a>
+    <a href="opensource.html" aria-current="page" data-nav="oss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a>
+    <a href="gallery.html" data-nav="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Gallery</a>
+    <a href="index.html#about" data-nav="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a>
+    <a href="index.html#contact" class="nav-cta" data-nav="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contact</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light theme" data-theme-toggle>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="drawer" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mb-1" d="M4 7h16"/><path class="mb-2" d="M4 12h16"/><path class="mb-3" d="M4 17h16"/></svg></button>
+</header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="dr-back" data-close></div>
+  <div class="dr-panel">
+    <div class="dr-top"><span class="dr-word"><svg class="brand-mark2" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg>Stanišić</span><button class="dr-x" type="button" aria-label="Close the menu" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <nav class="dr-nav" aria-label="Menu">
+      <a href="work.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg></span>Work<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="opensource.html" aria-current="page"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg></span>Open Source<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="gallery.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span>Gallery<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="index.html#about"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span>About<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="index.html#contact"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>Contact<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+    </nav>
+    <div class="dr-foot">
+      <a class="dr-mail" href="mailto:stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stanisic.dev@gmail.com</a>
+      <button class="theme dr-theme" type="button" aria-label="Switch to light theme" data-theme-toggle><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg></button>
+    </div>
+  </div>
+</div>
+<main id="main">
+<section class="osp" id="top" aria-labelledby="osp-h">
+  <header class="sec-h osp-h">
+    <p class="kicker"><span>Open source</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>stanisic-dev on GitHub</p>
+    <h1 id="osp-h" class="h2">I publish the parts that can be <em>proven.</em></h1>
+    <p class="lede">21 public projects, rebuilt from BetGenius, Formion, OMNIX and Vendreel as standalone code with tests, CI and an MIT licence: 6 flagship apps with live demos, 12 libraries that run below in your browser, and 3 desktop apps you can download for Windows.</p>
+  </header>
+  <header class="os-gh rv" id="flagships">
+    <h2 class="os-gt"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Flagship projects<span class="os-gc">6</span></h2>
+    <p>Full applications, each with a live demo on GitHub Pages.</p>
+  </header>
+  <ul class="rgrid rgrid-f" data-n="6">
+    <li class="rc rc-big rv" style="--i:0" id="repo-market-terminal">
+      <p class="rc-shot"><img src="img/oss-market-terminal-800.webp" srcset="img/oss-market-terminal-800.webp 800w, img/oss-market-terminal-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="market-terminal: liquidity heatmap, footprint, DOM ladder and liquidation tape on live data" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>market-terminal</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">A browser-only market microstructure terminal on live public data. Three order books (Binance, Bybit, Hyperliquid) live in a Web Worker, and a Bookmap-style heatmap gets one new column every 100 ms. Footprint, CVD, DOM and liquidations sit alongside.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>112 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~98 % coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M7 6.8h.01M9.5 6.8h.01"/><path class="ic-a" d="m10.5 12.5 3.5 2-3.5 2z"/></svg>13 e2e</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Web Workers</li><li>WebSocket</li><li>Canvas</li><li>Vite</li><li>Playwright</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="https://stanisic-dev.github.io/market-terminal/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/market-terminal" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:1" id="repo-app-forge">
+      <p class="rc-shot"><img src="img/oss-app-forge-800.webp" srcset="img/oss-app-forge-800.webp 800w, img/oss-app-forge-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="app-forge workspace: the agent plan, file diffs and the live preview" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>app-forge</b><span class="rc-from">OMNIX</span></p>
+      <p class="rc-l">Describe an app by voice or text and an agent plans it, writes the files, runs checks and shows a sandboxed live preview. You can press Stop at any step and give it a new instruction. The demo replays a real session.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>88 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~98 % coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M7 6.8h.01M9.5 6.8h.01"/><path class="ic-a" d="m10.5 12.5 3.5 2-3.5 2z"/></svg>8 e2e</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>LLM agents</li><li>CodeMirror 6</li><li>Vite</li><li>Playwright</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="https://stanisic-dev.github.io/app-forge/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/app-forge" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:2" id="repo-self-healing-lab">
+      <p class="rc-shot"><img src="img/oss-self-healing-lab-800.webp" srcset="img/oss-self-healing-lab-800.webp 800w, img/oss-self-healing-lab-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="self-healing-lab replay: injected faults, operator actions and verified recoveries" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>self-healing-lab</b><span class="rc-from">OMNIX</span></p>
+      <p class="rc-l">A runnable SRE lab. A chaos service breaks a small shop (API, worker, Postgres, Redis) on purpose; an operator notices, fixes it, checks that the fix held and writes the postmortem. The replay shows eight faults healed with nobody touching it.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>94 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>85 % coverage gate</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>FastAPI</li><li>Docker</li><li>Prometheus</li><li>Grafana</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="https://stanisic-dev.github.io/self-healing-lab/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/self-healing-lab" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:3" id="repo-quant-lab">
+      <p class="rc-shot"><img src="img/oss-quant-lab-800.webp" srcset="img/oss-quant-lab-800.webp 800w, img/oss-quant-lab-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="quant-lab report: a sweep that wins in sample and fails on the holdout" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>quant-lab</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">A backtesting lab built to show when a result is not real. The Rust event engine runs about 10.5 M events/s, 35× the pure-Python reference. Around it: walk-forward selection, a SHA-256 pre-registration lock, Benjamini–Hochberg and the deflated Sharpe ratio.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#dea584"></i>Rust</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="M13 3 5.5 13.5H11L10 21l7.5-10.5H12z"/></svg>~10.5 M events/s</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~94 % coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Rust</li><li>Python</li><li>PyO3</li><li>pytest</li><li>hypothesis</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="https://stanisic-dev.github.io/quant-lab/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/quant-lab" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:4" id="repo-chain-indexer">
+      <p class="rc-shot"><img src="img/oss-chain-indexer-800.webp" srcset="img/oss-chain-indexer-800.webp 800w, img/oss-chain-indexer-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="chain-indexer token page: candles built from swaps, whale feed and holders on Base" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>chain-indexer</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">A reorg-safe EVM indexer with a REST + GraphQL API and a token dashboard on real Base data. Reorg rollback is proven by property tests against SQLite, Postgres and a real anvil node. It ships with the Solidity suite it was built to watch.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>86 + 87 Solidity tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>100 % contract coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M7 6.8h.01M9.5 6.8h.01"/><path class="ic-a" d="m10.5 12.5 3.5 2-3.5 2z"/></svg>16 e2e</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Solidity</li><li>Foundry</li><li>GraphQL</li><li>Postgres</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="https://stanisic-dev.github.io/chain-indexer/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/chain-indexer" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:5" id="repo-creative-forge">
+      <p class="rc-shot"><img src="img/oss-creative-forge-800.webp" srcset="img/oss-creative-forge-800.webp 800w, img/oss-creative-forge-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="creative-forge studio: brand kit, template and every size rendered live" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>creative-forge</b><span class="rc-from">Vendreel</span></p>
+      <p class="rc-l">A brand-kit creative generator. Data-driven templates render Instagram carousels, IAB banners, thumbnails and short clips from one deterministic renderer: the same pixels in the browser and on the server. A CSV turns into dozens of on-brand creatives.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>187 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~98 % coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M7 6.8h.01M9.5 6.8h.01"/><path class="ic-a" d="m10.5 12.5 3.5 2-3.5 2z"/></svg>23 e2e</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Canvas</li><li>Node.js</li><li>ffmpeg</li><li>fal.ai</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="https://stanisic-dev.github.io/creative-forge/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/creative-forge" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+  </ul>
+  <header class="os-gh rv" id="libraries">
+    <h2 class="os-gt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></svg>Libraries<span class="os-gc">12</span></h2>
+    <p>Small, tested pieces pulled out of my products.</p>
+  </header>
+  <ul class="rgrid" data-n="12">
+    <li class="rc rv" style="--i:0" id="repo-fair-odds">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>fair-odds</b><span class="rc-from">BetGenius</span></p>
+      <p class="rc-l">Removes the bookmaker's margin with four methods, compares prices across books, finds value and sizes stakes with fractional Kelly.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>18 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Library + CLI</li><li>Docker</li><li>Type-checked</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-fair-odds"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/fair-odds" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:1" id="repo-market-calibration">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>market-calibration</b><span class="rc-from">BetGenius</span></p>
+      <p class="rc-l">Can a football model beat the closing market? Four seasons, six leagues, walk-forward, proper scoring rules. For my models the answer is no, and the code shows it.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>26 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Python 3.11 & 3.12</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>pytest</li><li>ruff</li><li>Docker</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-market-calibration"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/market-calibration" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:2" id="repo-scroll-scrub-hero">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>scroll-scrub-hero</b><span class="rc-from">Vendreel</span></p>
+      <p class="rc-l">The opening scene of a Vendreel site as a module: an image sequence on one canvas, scroll is the timeline. Coarse-to-fine preloading, a lighter set for phones.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#f1e05a"></i>JavaScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>17 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>0 dependencies</li><li>GitHub Pages demo</li><li>Reduced motion</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-scroll-scrub-hero"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/scroll-scrub-hero" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:3" id="repo-form-engine">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>form-engine</b><span class="rc-from">BetGenius</span></p>
+      <p class="rc-l">The Smart Favorites rules as a library: standings, a 0–100 form score, an opponent filter and a price cap, plus a filter that learns, walk-forward, which kinds of picks fall short of their price.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>16 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Python 3.11 & 3.12</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Walk-forward</li><li>10 leagues, 4 seasons</li><li>Honest CI</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-form-engine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/form-engine" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:4" id="repo-orderflow-footprint">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>orderflow-footprint</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">Formion's order-flow core: bid × ask at every price, diagonal and stacked imbalances, delta and CVD, volume profile, absorption, a DOM ladder and a zoomable canvas chart.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>29 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>0 dependencies</li><li>936k real trades</li><li>Canvas</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-orderflow-footprint"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/orderflow-footprint" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:5" id="repo-hand-gestures">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>hand-gestures</b><span class="rc-from">OMNIX</span></p>
+      <p class="rc-l">OMNIX's gesture control as pure logic: pinch with hysteresis, pinch-drag zoom, a finger snap, a two-hand clap, cooldowns and events, tested on 14 recorded landmark sequences.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>19 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>MediaPipe</li><li>Recorded fixtures</li><li>Camera on click</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-hand-gestures"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/hand-gestures" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:6" id="repo-bet-settler">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>bet-settler</b><span class="rc-from">BetGenius</span></p>
+      <p class="rc-l">Settles football bets from the final score: 1X2, double chance, draw-no-bet, over/under and Asian handicap with quarter lines, BTTS, correct score, HT/FT and accumulators with void legs.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>334 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Table-driven tests</li><li>Market parser</li><li>0 dependencies</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-bet-settler"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/bet-settler" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:7" id="repo-hyperliquid-read">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>hyperliquid-read</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">A typed, read-only client for Hyperliquid's public API: markets, mids, L2 book, trades, funding, an address's positions and fills, and a WebSocket with backoff and resubscribe. No signing, no trading.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>39 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Read-only</li><li>Live demo</li><li>Recorded fixtures</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-hyperliquid-read"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/hyperliquid-read" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:8" id="repo-llm-router">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>llm-router</b><span class="rc-from">Vendreel</span></p>
+      <p class="rc-l">Routes each task to the best measured model, falls back through circuit breakers and timeouts, retries with jitter, deduplicates by key and refuses calls over the daily budget.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>44 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Fake-provider tests</li><li>Budget caps</li><li>Trace events</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-llm-router"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/llm-router" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:9" id="repo-karaoke-captions">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>karaoke-captions</b><span class="rc-from">Vendreel</span></p>
+      <p class="rc-l">Turns ElevenLabs or Whisper word timings into karaoke captions: balanced line breaks, spoken / current / upcoming state, SRT, WebVTT and ASS with \k tags, and a canvas renderer.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>57 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Node 22 & 24</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Golden-file tests</li><li>ASS \k export</li><li>Canvas renderer</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-karaoke-captions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/karaoke-captions" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:10" id="repo-segment-map">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>segment-map</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">Judges a strategy or signal segment by segment: cluster-bootstrap intervals, Benjamini–Hochberg, min-n gates and walk-forward selection, with a segment map and an HTML report.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>45 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Python 3.11 & 3.12</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>pytest + ruff</li><li>Known-truth tests</li><li>HTML report</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-segment-map"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/segment-map" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rv" style="--i:11" id="repo-service-sentinel">
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>service-sentinel</b><span class="rc-from">OMNIX</span></p>
+      <p class="rc-l">A watchdog for a small fleet: YAML checks, a per-check state machine, alerts that back off from 15 minutes to 16 hours on a stable key, guarded restarts, dry-run and a JSON status endpoint.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>78 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 8.2v7.6M8.1 6.7c4.5.5 7.6 2.2 7.9 4.1"/></svg>CI · Python 3.11 & 3.12</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>pytest + ruff</li><li>Dry-run</li><li>Incident replay</li></ul>
+      <p class="rc-links"><a class="rc-demo" href="#demo-service-sentinel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo</a><a href="https://github.com/stanisic-dev/service-sentinel" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+  </ul>
+  <header class="os-gh rv" id="desktop">
+    <h2 class="os-gt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.8"/><path d="M8.5 20h7M12 16.5V20"/><path class="ic-a" d="M12 7.5v5.5m0 0-2.2-2.2M12 13l2.2-2.2"/></svg>Desktop apps<span class="os-gc">3</span></h2>
+    <p>Native apps with ready-built downloads in GitHub Releases.</p>
+  </header>
+  <ul class="rgrid rgrid-d" data-n="3">
+    <li class="rc rc-big rv" style="--i:0" id="repo-trade-journal-desktop">
+      <p class="rc-shot"><img src="img/oss-trade-journal-desktop-800.webp" srcset="img/oss-trade-journal-desktop-800.webp 800w, img/oss-trade-journal-desktop-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="Trade Journal dashboard: KPI tiles, equity curve and breakdown by symbol" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>trade-journal-desktop</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">A Windows trade journal. It reads Binance, Bybit or OKX history and splits results by symbol, weekday, hour, tag and side, all in one local SQLite file.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#178600"></i>C#</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>98 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>97 % coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8 10.5 4.8v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 13h7v6.7l-7-1zM12 13h8.5v8l-8.5-1.2z"/></svg>Windows</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>.NET 9</li><li>WPF</li><li>SQLite</li></ul>
+      <p class="rc-fmt">v1.0.0 · .exe · installer</p><p class="rc-links"><a class="rc-demo" href="https://github.com/stanisic-dev/trade-journal-desktop/releases/latest" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4.5 16.5v2a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg>Download .exe<span class="sr"> (GitHub release, opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/trade-journal-desktop" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:1" id="repo-market-terminal-desktop">
+      <p class="rc-shot"><img src="img/oss-market-terminal-desktop-800.webp" srcset="img/oss-market-terminal-desktop-800.webp 800w, img/oss-market-terminal-desktop-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="market-terminal-desktop: terminal window with the mini price ticker on top" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>market-terminal-desktop</b><span class="rc-from">Formion</span></p>
+      <p class="rc-l">market-terminal in its own window, with a tray icon, automatic reconnect when the network drops, settings saved on disk and an always-on-top mini price ticker.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#dea584"></i>Rust</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>48 Rust + 34 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9h17M7 6.8h.01M9.5 6.8h.01"/><path class="ic-a" d="m10.5 12.5 3.5 2-3.5 2z"/></svg>19 e2e</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8 10.5 4.8v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 13h7v6.7l-7-1zM12 13h8.5v8l-8.5-1.2z"/></svg>Win · macOS · Linux</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>Tauri 2</li><li>TypeScript</li><li>Playwright</li></ul>
+      <p class="rc-fmt">v1.0.0 · .exe · .msi · AppImage · .dmg</p><p class="rc-links"><a class="rc-demo" href="https://github.com/stanisic-dev/market-terminal-desktop/releases/latest" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4.5 16.5v2a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg>Download .exe<span class="sr"> (GitHub release, opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/market-terminal-desktop" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+    <li class="rc rc-big rv" style="--i:2" id="repo-media-batch">
+      <p class="rc-shot"><img src="img/oss-media-batch-800.webp" srcset="img/oss-media-batch-800.webp 800w, img/oss-media-batch-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="media-batch: a batch running on three threads with live status per file" loading="lazy" decoding="async"></p>
+      <p class="rc-top"><span class="rc-gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><b>media-batch</b><span class="rc-from">Vendreel</span></p>
+      <p class="rc-l">A folder of photos and clips in, ready-to-post files out: resized to social formats, converted, watermarked, with GPS and camera data stripped, and a poster frame for every video.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>120 tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~95 % coverage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.8 10.5 4.8v6.7h-7zM12 4.6l8.5-1.1v8H12zM3.5 13h7v6.7l-7-1zM12 13h8.5v8l-8.5-1.2z"/></svg>Windows .exe</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>MIT</li></ul>
+      <ul class="rc-x"><li>PySide6</li><li>FFmpeg</li><li>Pillow</li></ul>
+      <p class="rc-fmt">v1.0.0 · .exe</p><p class="rc-links"><a class="rc-demo" href="https://github.com/stanisic-dev/media-batch/releases/latest" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4.5 16.5v2a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg>Download .exe<span class="sr"> (GitHub release, opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/media-batch" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg></a></p>
+    </li>
+  </ul>
+</section>
+
+<section class="oss osd" id="demos" aria-labelledby="osd-h">
+  <header class="sec-h">
+    <p class="kicker rv"><span>Live</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Demos</p>
+    <h2 id="osd-h" class="h2 rv">Try them <em>here.</em></h2>
+  </header>
+  <div class="oss-grid">
+    <article class="repo rv" id="demo-fair-odds" data-tour-hold="1200">
+      <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>fair-odds <span class="lang">TypeScript</span></h3>
+      <p>Removes the bookmaker's margin with four methods, compares prices across books, finds value and sizes stakes with fractional Kelly. Library, CLI, 18 tests, Docker and CI.</p>
+      <div class="calc" data-calc>
+        <p class="calc-t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-6"/></svg>Try it: remove the margin from a 1X2 market</p>
+        <div class="calc-grid">
+          <span></span><span class="h">Home</span><span class="h">Draw</span><span class="h">Away</span>
+          <label class="rl" for="r0">Odds</label>
+          <input id="r0" inputmode="decimal" value="1.95" aria-label="Odds, home"><input id="r1" inputmode="decimal" value="3.60" aria-label="Odds, draw"><input id="r2" inputmode="decimal" value="4.20" aria-label="Odds, away">
+          <span class="rl">Fair odds</span>
+          <output id="f0">–</output><output id="f1">–</output><output id="f2">–</output>
+        </div>
+        <div class="bars" aria-hidden="true"><i id="b0"></i><i id="b1"></i><i id="b2"></i></div>
+        <div class="calc-foot">
+          <div class="seg" role="radiogroup" aria-label="De-vig method">
+            <button type="button" role="radio" aria-checked="true" data-m="shin">Shin</button><button type="button" role="radio" aria-checked="false" data-m="power">Power</button><button type="button" role="radio" aria-checked="false" data-m="multiplicative">Mult.</button>
+          </div>
+          <span class="calc-out" id="calc-out" aria-live="polite">–</span>
+        </div>
+        <div class="cmp">
+          <p class="calc-st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M9 4v16"/></svg>Four methods, same market</p>
+          <table class="cmp-t"><thead><tr><th scope="col">Method</th><th scope="col">Home</th><th scope="col">Draw</th><th scope="col">Away</th></tr></thead><tbody id="cmp-b"></tbody></table>
+        </div>
+        <div class="ev">
+          <p class="calc-st"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v10M9.3 9.6c0-1.3 1.2-2.1 2.7-2.1s2.7.8 2.7 2c0 2.8-5.4 1.4-5.4 4.4 0 1.2 1.2 2.1 2.7 2.1s2.7-.8 2.7-2.1"/></svg>Is another book's price worth it?</p>
+          <div class="ev-row">
+            <div class="seg seg-sm" role="radiogroup" aria-label="Outcome">
+              <button type="button" role="radio" aria-checked="true" data-o="0">Home</button><button type="button" role="radio" aria-checked="false" data-o="1">Draw</button><button type="button" role="radio" aria-checked="false" data-o="2">Away</button>
+            </div>
+            <label class="ev-in"><span>offered</span><input id="ev-o" inputmode="decimal" value="2.10" aria-label="Offered odds"></label>
+          </div>
+          <dl class="ev-out" aria-live="polite">
+            <div><dt>Expected value</dt><dd id="ev-ev">–</dd></div>
+            <div><dt>Fair price</dt><dd id="ev-ed">–</dd></div>
+            <div><dt>Stake, ¼ Kelly</dt><dd id="ev-k">–</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="links"><a href="https://github.com/stanisic-dev/fair-odds" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg>Source</a></p>
+    </article>
+    <article class="repo rv" id="demo-market-calibration" data-tour-hold="1400">
+      <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>market-calibration <span class="lang">Python</span></h3>
+      <p>Can a football model beat the closing market? Four seasons, six leagues, walk-forward, proper scoring rules. The answer, for my models: <b>no</b>. The market is the better forecaster, and the code shows it.</p>
+      <figure class="cal" data-cal>
+        <div class="cal-tabs" role="radiogroup" aria-label="Forecast shown against the market">
+          <button type="button" role="radio" aria-checked="true" data-k="market">Market only</button><button type="button" role="radio" aria-checked="false" data-k="dc">+ Dixon-Coles</button><button type="button" role="radio" aria-checked="false" data-k="elo">+ Elo</button>
+        </div>
+        <svg class="cal-svg" viewBox="0 0 420 330" role="img" aria-labelledby="cal-cap"></svg>
+        <figcaption id="cal-cap">Calibration on <b>9,279 matches</b> (2022/23 – 2025/26), all outcomes pooled in 12 bins. On the diagonal = a forecast of 40&nbsp;% happens 40&nbsp;% of the time. Closing-market error: <b>0.004</b>.</figcaption>
+        <dl class="cal-ece" aria-label="Calibration error by forecast, lower is better">
+          <div data-k="market"><dt>Closing market</dt><dd>0.004</dd></div>
+          <div data-k="dc"><dt>Dixon-Coles</dt><dd>0.009</dd></div>
+          <div data-k="elo"><dt>Elo</dt><dd>0.013</dd></div>
+        </dl>
+      </figure>
+      <p class="links"><a href="https://github.com/stanisic-dev/market-calibration" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg>Source</a></p>
+    </article>
+    <article class="repo repo-wide rv" id="demo-scroll-scrub-hero" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>scroll-scrub-hero <span class="lang">JavaScript</span></h3>
+        <p>The opening scene of a Vendreel site, pulled out as a module: an image sequence on one canvas, where scroll is the timeline. No WebGL, no dependencies.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-5 3 10 2-5h6"/></svg><span><b>Coarse-to-fine preloading.</b> First, last, middle, then the gaps, so a fast scroll never lands on an empty frame.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span><b>A lighter set for phones</b> and a still poster for reduced motion.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>17 tests</b> for the frame math and the load queue, CI and a GitHub Pages demo.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>0 dependencies</li><li>72 + 36 frames</li><li>2.2 MB of WebP</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/scroll-scrub-hero" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg>Source</a></p>
+      </div>
+      <figure class="ssh" data-ssh>
+        <div class="ssh-box" tabindex="0" role="region" aria-label="Scroll inside this box to play the sequence">
+          <div class="ssh-stage"><canvas class="ssh-c" aria-label="A ring of particles turning around a globe"></canvas>
+            <div class="ssh-hud" aria-hidden="true"><span class="ssh-f">frame 1 / 36</span><i class="ssh-bar"><i></i></i></div>
+            <p class="ssh-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="16" rx="5"/><path class="ssh-wh" d="M12 7v3"/></svg>scroll inside</p>
+          </div>
+          <div class="ssh-spacer" aria-hidden="true"></div>
+        </div>
+        <figcaption>Live: the real module, 36 frames generated from code. Scroll inside the box, then back up.</figcaption>
+      </figure>
+    </article>
+      <article class="repo repo-wide osx rv" id="demo-form-engine" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>form-engine <span class="lang">Python</span></h3>
+        <p>The Smart Favorites rules from BetGenius as a Python library, replayed walk-forward on ten leagues and four seasons of public data.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M7.5 15l3-4 3 2.5L18 8"/></svg><span><b>Table, form, rules.</b> Home and away records apart, a 0–100 form score, strong and risky teams, an opponent filter, double chance and a price cap.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="M12 7.5v5l3 2"/></svg><span><b>Learns only from the past.</b> A filter drops segments whose hit rate falls short of their own break-even, deciding each day from picks settled before it.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Measured, not promised.</b> 1,237 picks: 74.1 % hit rate against a 74.8 % break-even; return −0.9 % [−4.3, +2.4]. 16 tests.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>Python</li><li>pytest + ruff</li><li>10 leagues</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/form-engine" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/form-engine/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/form-engine/" data-allow="">
+          <img src="img/oss-form-engine.webp" alt="League table, form chart, the latest ticket and the walk-forward chart" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-orderflow-footprint" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>orderflow-footprint <span class="lang">TypeScript</span></h3>
+        <p>The order-flow core of Formion Chart Pro, rebuilt as a dependency-free TypeScript library with its own canvas chart.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 9.5h16M4 14.5h16"/></svg><span><b>Bid × ask at every price.</b> Footprint candles, POC, diagonal and stacked imbalances, delta, CVD, volume profile and absorption.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-5 3 10 2-5h6"/></svg><span><b>936,478 real trades.</b> Three hours of public BTCUSDT aggTrades, 1.6 MB, decoded and built in your browser in under a second.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>29 tests</b> for the aggregation math, imbalances, CVD, the view math and the chart itself.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>0 dependencies</li><li>Canvas</li><li>Zoom + pan</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/orderflow-footprint" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/orderflow-footprint/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/orderflow-footprint/" data-allow="">
+          <img src="img/oss-orderflow-footprint.webp" alt="Footprint chart of BTCUSDT with bid and ask volume per price, delta, CVD and a DOM ladder" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-hand-gestures" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>hand-gestures <span class="lang">TypeScript</span></h3>
+        <p>The gesture control from OMNIX, pulled out of a React hook into pure logic that runs on recorded hand landmarks.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="13" r="3.5"/><circle cx="16" cy="10" r="3.5"/></svg><span><b>Pinch, zoom, snap, clap.</b> Pinch with hysteresis, pinch-drag zoom, a finger snap and a two-hand clap, with cooldowns and an event API.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="12" height="12" rx="2"/><path d="m15.5 10 5-3v10l-5-3"/></svg><span><b>Camera only on click.</b> MediaPipe loads with an integrity check when you ask; no camera, and it replays a recorded session.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>19 tests</b> on 14 recorded landmark sequences, false positives included.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>MediaPipe</li><li>Recorded fixtures</li><li>Event API</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/hand-gestures" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/hand-gestures/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/hand-gestures/" data-allow="camera">
+          <img src="img/oss-hand-gestures.webp" alt="Hand skeleton preview and a zoomable demo scene" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-bet-settler" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>bet-settler <span class="lang">TypeScript</span></h3>
+        <p>The settlement core of BetGenius: every ticket is graded from the final score, and quarter lines used to be where the bugs lived.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17"/></svg><span><b>Split stakes, settled right.</b> Asian handicap and over/under on quarter lines become half win, half loss or half push, with the multiplier explained.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span><b>Tickets with void legs.</b> Accumulators multiply the legs; a void leg counts as 1.0, a lost leg loses the ticket.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>334 tests</b> table-driven, plus property checks over every score and line.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>TypeScript</li><li>0 dependencies</li><li>Market parser</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/bet-settler" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/bet-settler/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/bet-settler/" data-allow="">
+          <img src="img/oss-bet-settler.webp" alt="Score steppers, market chips and each settlement with its explanation" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-hyperliquid-read" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>hyperliquid-read <span class="lang">TypeScript</span></h3>
+        <p>The read side of the Hyperliquid tabs in Formion, as a small typed client that cannot sign or trade.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h13"/></svg><span><b>Book, trades, funding, accounts.</b> Every public info call Formion reads, typed, with helpers that turn decimal strings into numbers.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><span><b>A socket that comes back.</b> Reconnects with backoff and jitter, resubscribes, pings and drops a silent connection.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Live from GitHub Pages.</b> The API allows browser calls, so this book is real; if it is unreachable, three recorded minutes replay.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>Read-only</li><li>WebSocket</li><li>39 tests</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/hyperliquid-read" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/hyperliquid-read/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/hyperliquid-read/" data-allow="">
+          <img src="img/oss-hyperliquid-read.webp" alt="Live BTC order book and trade tape from Hyperliquid" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-llm-router" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>llm-router <span class="lang">TypeScript</span></h3>
+        <p>The layer that sits between Vendreel and Formion features and several model providers, without any provider in it.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h4l6 12h4M5 18h4l2-4M15 6h4"/></svg><span><b>Measured routing.</b> Cost, latency, success and quality are smoothed per model, and the ranking follows what was actually measured.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/></svg><span><b>Breakers and budgets.</b> A failing provider is cut off and probed later; a caller over its daily cap is refused before the call.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>44 tests</b> on fake providers and a fake clock: outages, slowness, rate limits, day rollover.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>Fallback</li><li>Idempotency</li><li>Simulator</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/llm-router" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/llm-router/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/llm-router/" data-allow="">
+          <img src="img/oss-llm-router.webp" alt="Router simulator with provider outages, breaker states, spend and a trace log" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-karaoke-captions" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>karaoke-captions <span class="lang">TypeScript</span></h3>
+        <p>Word-by-word captions from Opus Video, the code-rendered video pipeline behind Vendreel and Formion films.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 13h11M4 18h7"/></svg><span><b>Lines that read well.</b> Breaks by width and by time, balances line lengths and never leaves one word alone.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg><span><b>Into any editor.</b> SRT, WebVTT with inline timing and ASS with \k karaoke tags; a canvas renderer for code-made video.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>57 tests</b> with golden SRT, WebVTT and ASS files. All timings in the demo are synthetic.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>ElevenLabs + Whisper</li><li>ASS \k</li><li>Canvas</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/karaoke-captions" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/karaoke-captions/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/karaoke-captions/" data-allow="">
+          <img src="img/oss-karaoke-captions.webp" alt="Animated caption with the current word in gold over a generated background" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-segment-map" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>segment-map <span class="lang">Python</span></h3>
+        <p>How I judge a strategy or signal in Formion research: segment by segment, with the multiple-testing bill paid.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span><b>Segments, not totals.</b> Cluster-bootstrap intervals per segment, Benjamini–Hochberg across them, small segments held back.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="M12 7.5v5l3 2"/></svg><span><b>Walk-forward.</b> Segments are chosen on past data and scored on the next window, so the whole selection process is judged.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>A toy example, labelled.</b> 1,461 public daily BTCUSDT closes: what passes in-sample did not carry forward. 45 tests.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>Python</li><li>pytest + ruff</li><li>HTML report</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/segment-map" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/segment-map/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/segment-map/" data-allow="">
+          <img src="img/oss-segment-map.webp" alt="Segment map table with intervals, BH-adjusted p-values and status labels" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+    <article class="repo repo-wide osx rv" id="demo-service-sentinel" data-tour-hold="1200">
+      <div class="rw-txt">
+        <h3><svg class="gh" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>service-sentinel <span class="lang">Python</span></h3>
+        <p>The watchdog idea from OMNIX, written down with every lesson that running it taught me.</p>
+        <ul class="rw-pts">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3l2-5 3 10 2-5h6"/></svg><span><b>Five kinds of checks.</b> HTTP, TCP, systemd, file freshness and commands, each with its own ok, degraded, failing and recovered states.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a6 6 0 0 0-6 6v4l-2 3h16l-2-3v-4a6 6 0 0 0-6-6z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span><b>Alerts that calm down.</b> One stable key per check and state, repeats after 15 min, 1 h, 4 h and 16 h, one recovered message.</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>78 tests</b> and a 32-hour incident replay recorded from the real engine on a fake clock.</span></li>
+        </ul>
+        <ul class="rw-chips"><li>YAML</li><li>Dry-run</li><li>Guarded restarts</li><li>MIT</li></ul>
+        <p class="links"><a href="https://github.com/stanisic-dev/service-sentinel" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Source</a><a href="oss/service-sentinel/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5"/></svg>Open full screen</a></p>
+      </div>
+      <figure class="osx-f">
+        <div class="osx-box" data-osx="oss/service-sentinel/" data-allow="">
+          <img src="img/oss-service-sentinel.webp" alt="Incident replay timeline with per-check state lanes and the alert log" width="960" height="490" loading="lazy" decoding="async">
+          <button class="osx-load" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Load the live demo</button>
+        </div>
+        <figcaption>Runs the published demo from the repository, loaded only when you ask for it.</figcaption>
+      </figure>
+    </article>
+  </div>
+  <p class="soon rv"><span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 2"/></svg>more coming</span>More packages are being cleaned up for release.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <p class="foot-word"><svg class="brand-mark2 foot-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg><span>Stanišić<em>.dev</em></span></p>
+      <p>Product engineer. Belgrade, Serbia.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>Work</p>
+      <a href="work.html#vendreel"><img class="fl-logo" src="img/logo-vendreel.png" alt="" width="20" height="20" loading="lazy">Vendreel</a><a href="work.html#formion"><img class="fl-logo" src="img/logo-formion.png" alt="" width="20" height="20" loading="lazy">Formion</a><a href="work.html#betgenius"><img class="fl-logo" src="img/logo-betgenius.png" alt="" width="20" height="20" loading="lazy">BetGenius</a><a href="work.html#omnix"><img class="fl-logo" src="img/logo-omnix.svg" alt="" width="20" height="20" loading="lazy">OMNIX</a>
+    </nav>
+    <nav class="foot-nav" aria-label="More">
+      <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.5" cy="12" r="1.5"/></svg>More</p>
+      <a href="index.html#build"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 13.5v7M13.5 17h7"/></svg>What I build</a><a href="opensource.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a><a href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg>Gallery</a><a href="index.html#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a><a href="index.html#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Contact</a>
+    </nav>
+    <div class="foot-nav">
+      <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14"/><path d="m21 3-7 18-4-7-7-4z"/></svg>Reach me</p>
+      <a href="mailto:stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</a>
+      <a href="https://github.com/stanisic-dev" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+      <a href="mailto:stanisic.dev@gmail.com?subject=CV%20request%20%E2%80%94%20stanisic.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4"/></svg>Request CV</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Stanišić</span>
+    <span>Hand-built: plain JavaScript, Three.js on capable desktops. No trackers, no cookies.</span>
+    <a class="to-top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-5.5 5.5M12 5l5.5 5.5"/></svg>Back to top</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="app.js?v=7"></script>
+<script type="module" src="r5.js?v=7"></script>
+<script>addEventListener("load",function(){var f=function(){var s=document.createElement("script");s.src="chat.js?v=10";document.body.appendChild(s)};"requestIdleCallback"in window?requestIdleCallback(f,{timeout:4000}):setTimeout(f,2500)})</script>
+<script src="oss8.js?v=1" defer></script>
+</body>
+</html>

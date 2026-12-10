@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stanišić — I build the whole thing, then I keep it alive</title>
+<meta name="description" content="Product engineer in Belgrade. Vendreel, Formion, BetGenius and OMNIX: four products designed, built and run end to end.">
+
+<meta name="theme-color" content="#060608">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gilroy-semibold-latinext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/gilroy-regular-latinext.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem('st-theme')||'dark'}catch(e){d.dataset.theme='dark'}d.classList.add('js');d.dataset.page='home';var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,gl=false;try{var c=document.createElement('canvas');gl=!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){}if(rm)d.classList.add('rm');if(!gl)d.classList.add('no-gl');if(rm)d.classList.add('static')})()</script>
+<link rel="stylesheet" href="style.min.css?v=7">
+<link rel="stylesheet" href="r5.css?v=7">
+<link rel="stylesheet" href="r7.min.css?v=1">
+<link rel="stylesheet" href="r8.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top" data-top>
+  <a class="brand" href="#top" aria-label="Stanišić, back to top">
+    <svg class="brand-mark2" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg>
+    <span class="brand-word">Stanišić</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="work.html" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg>Work</a>
+    <a href="opensource.html" data-nav="oss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a>
+    <a href="gallery.html" data-nav="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Gallery</a>
+    <a href="#about" data-nav="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a>
+    <a href="#contact" class="nav-cta" data-nav="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contact</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light theme" data-theme-toggle>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="drawer" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mb-1" d="M4 7h16"/><path class="mb-2" d="M4 12h16"/><path class="mb-3" d="M4 17h16"/></svg></button>
+</header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="dr-back" data-close></div>
+  <div class="dr-panel">
+    <div class="dr-top"><span class="dr-word"><svg class="brand-mark2" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg>Stanišić</span><button class="dr-x" type="button" aria-label="Close the menu" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <nav class="dr-nav" aria-label="Menu">
+      <a href="work.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg></span>Work<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="opensource.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg></span>Open Source<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="gallery.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span>Gallery<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="#about"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span>About<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="#contact"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>Contact<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+    </nav>
+    <div class="dr-foot">
+      <a class="dr-mail" href="mailto:stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stanisic.dev@gmail.com</a>
+      <button class="theme dr-theme" type="button" aria-label="Switch to light theme" data-theme-toggle><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg></button>
+    </div>
+  </div>
+</div>
+<main id="main">
+<section class="hx hx-lite night" id="top" aria-label="Introduction" data-intro-only>
+  <div class="hx-sticky">
+    <div class="hx-bg" aria-hidden="true"><div class="hx-glow"></div></div>
+    <canvas class="hx-lite-c" aria-hidden="true"></canvas>
+    <canvas class="hx-gl" aria-hidden="true"></canvas>
+    <div class="hx-shade" aria-hidden="true"></div>
+    <div class="hx-l hx-intro on" data-s="0">
+      <p class="eyebrow"><span class="live" aria-hidden="true"></span>Product engineer · AI · Trading · Media<span class="ey-sep" aria-hidden="true"></span><span class="ey-open">Belgrade · open to remote roles</span></p>
+      <h1 class="hx-h1"><span class="ln"><span>I build the whole thing.</span></span><span class="ln"><span>Then I keep it <em>alive.</em></span></span></h1>
+      <p class="hx-lede">I'm <b>Stanišić</b>, a full-stack &amp; AI product engineer. I designed, built and run four products in production, from the first commit to the server that wakes up at 3&nbsp;a.m.</p>
+      <ul class="hx-prods" aria-label="Products in production">
+        <li><a href="https://formion.ai" target="_blank" rel="noopener"><img src="img/logo-formion.png" alt="" width="22" height="22"><b>Formion</b><span>trading</span></a></li>
+        <li><a href="https://vendreel.com" target="_blank" rel="noopener"><img src="img/logo-vendreel.png" alt="" width="22" height="22"><b>Vendreel</b><span>AI media</span></a></li>
+        <li><a href="https://betgenius.live" target="_blank" rel="noopener"><img src="img/logo-betgenius.png" alt="" width="22" height="22"><b>BetGenius</b><span>sports analytics</span></a></li>
+        <li><a href="#products"><img src="img/logo-omnix.svg" alt="" width="22" height="22"><b>OMNIX</b><span>voice-to-app</span></a></li>
+      </ul>
+      <p class="hx-stack">Next.js · TypeScript · Python · LLM &amp; RAG · REST &amp; WebSocket APIs</p>
+      <div class="hx-cta">
+        <a class="btn btn-hot" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="M12 5v14m0 0-5.5-5.5M12 19l5.5-5.5"/></svg>See the work</a>
+        <a class="btn btn-ghost" href="mailto:stanisic.dev@gmail.com?subject=CV%20request%20%E2%80%94%20stanisic.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M9.8 13h5.4M9.8 16.4h3.6"/></svg>Request my CV</a>
+      </div>
+    </div>
+    <a class="hx-down" href="#products" aria-label="Scroll to the products"><span class="mouse"><i></i></span></a>
+  </div>
+</section>
+
+<section class="prod" id="products" aria-labelledby="pr-h">
+  <header class="sec-h">
+    <p class="kicker rv"><span>01</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>Products</p>
+    <h2 id="pr-h" class="h2">Four products in production, <em>every layer mine.</em></h2>
+  </header>
+  <ul class="pr-grid">
+    <li class="pr-c rv" style="--wc:#ff8a3d;--i:0" id="p-vendreel">
+      <a class="pr-img" href="work.html#vendreel" tabindex="-1" aria-hidden="true"><img src="img/r7/p-vendreel.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a>
+      <div class="pr-b">
+        <p class="pr-k"><img class="pr-logo" src="img/logo-vendreel.png" alt="" width="30" height="30"><b>Vendreel</b><span>Co-founder · lead engineer</span></p>
+        <p class="pr-d">AI media studio: one idea in, images, video, 3D, websites and lessons out.</p>
+        <ul class="pr-f" aria-label="Vendreel in numbers"><li><b>31</b><span>creation studios</span></li><li><b>29</b><span>voice languages</span></li><li><b>11</b><span>UI languages</span></li></ul>
+        <a class="pr-go" href="work.html#vendreel">Case study<span class="sr"> about Vendreel</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></a>
+      </div>
+    </li>
+    <li class="pr-c rv" style="--wc:#2fe6d6;--i:1" id="p-formion">
+      <a class="pr-img" href="work.html#formion" tabindex="-1" aria-hidden="true"><img src="img/r7/p-formion.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a>
+      <div class="pr-b">
+        <p class="pr-k"><img class="pr-logo" src="img/logo-formion.png" alt="" width="30" height="30"><b>Formion</b><span>Founder · lead engineer</span></p>
+        <p class="pr-d">Trading platform: analysis, backtests, exchange and DEX trading, self-custody wallet.</p>
+        <ul class="pr-f" aria-label="Formion in numbers"><li><b>169</b><span>pages and tools</span></li><li><b>7</b><span>wallet chains</span></li><li><b>11</b><span>languages</span></li></ul>
+        <a class="pr-go" href="work.html#formion">Case study<span class="sr"> about Formion</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></a>
+      </div>
+    </li>
+    <li class="pr-c rv" style="--wc:#5ef0a0;--i:2" id="p-betgenius">
+      <a class="pr-img" href="work.html#betgenius" tabindex="-1" aria-hidden="true"><img src="img/r7/p-betgenius.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a>
+      <div class="pr-b">
+        <p class="pr-k"><img class="pr-logo" src="img/logo-betgenius.png" alt="" width="30" height="30"><b>BetGenius</b><span>Founder · lead engineer</span></p>
+        <p class="pr-d">Sports models that learn, and a lab that measures every pick against the market.</p>
+        <ul class="pr-f" aria-label="BetGenius in numbers"><li><b>150+</b><span>backend services</span></li><li><b>~60</b><span>odds sources</span></li><li><b>9</b><span>sports</span></li></ul>
+        <a class="pr-go" href="work.html#betgenius">Case study<span class="sr"> about BetGenius</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></a>
+      </div>
+    </li>
+    <li class="pr-c rv" style="--wc:#8af3ff;--i:3" id="p-omnix">
+      <a class="pr-img" href="work.html#omnix" tabindex="-1" aria-hidden="true"><img src="img/r7/p-omnix.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a>
+      <div class="pr-b">
+        <p class="pr-k"><img class="pr-logo" src="img/logo-omnix.svg" alt="" width="30" height="30"><b>OMNIX</b><span>Creator · private</span></p>
+        <p class="pr-d">An AI studio that builds apps by voice, and an ops brain that keeps the servers healthy.</p>
+        <ul class="pr-f" aria-label="OMNIX in numbers"><li><b>2</b><span>AI models per job</span></li><li><b>4</b><span>memory tiers</span></li><li><b>3</b><span>servers it heals</span></li></ul>
+        <a class="pr-go" href="work.html#omnix">Case study<span class="sr"> about OMNIX</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></a>
+      </div>
+    </li>
+  </ul>
+  <p class="pr-more rv"><a class="go" href="work.html">All four case studies<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></a></p>
+</section>
+
+<section class="capc" id="build" aria-labelledby="cb-h">
+  <header class="sec-h">
+    <p class="kicker rv"><span>02</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 13.5v7M13.5 17h7"/></svg>What I can build</p>
+    <h2 id="cb-h" class="h2">From an exchange API to a self-healing server, <em>every layer.</em></h2>
+  </header>
+  <ul class="cb-grid" data-lit>
+    <li class="cb-t" style="--i:0"><a href="work.html#formion"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ca-1" d="M4 15l4-4 3 3 6-7"/><path d="M14 7h3v3"/><path d="M4 20h16"/></svg></span><span class="cb-tx"><b>Trading integrations</b><span class="cb-one">Exchange APIs, DEX swaps, Hyperliquid, cTrader</span></span><span class="cb-more" aria-hidden="true">Bybit, Binance and other exchange APIs · DEX swaps through Jupiter, LI.FI, CoW and Uniswap · Hyperliquid perps · cTrader · Polymarket</span></a></li>
+    <li class="cb-t" style="--i:1"><a href="work.html#betgenius"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ca-2" d="m12 7.5 3.8 2.8-1.5 4.5H9.7l-1.5-4.5z"/></svg></span><span class="cb-tx"><b>Betting automation</b><span class="cb-one">Cloudbet API and auto-bet rules with hard limits</span></span><span class="cb-more" aria-hidden="true">Cloudbet API: odds, balance, single and multi bets, a 30-second bet watcher · auto-bet rules with safety limits · about 60 odds sources · paper tracking</span></a></li>
+    <li class="cb-t" style="--i:2"><a href="work.html#betgenius"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2"/><circle cx="6" cy="17" r="2"/><circle cx="18" cy="12" r="2"/><path class="ca-3" d="M8 7.6 16 11.4M8 16.4l8-3.8"/></svg></span><span class="cb-tx"><b>AI and ML that learn</b><span class="cb-one">Filters that retrain on every settled pick</span></span><span class="cb-more" aria-hidden="true">Self-learning filters that retrain on every settled pick · walk-forward calibration · closing-line measurement · LLM analysis with capped adjustments</span></a></li>
+    <li class="cb-t" style="--i:3"><a href="work.html#formion"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M16 12.5h4.5"/><circle class="ca-4" cx="16" cy="12.5" r="1.3"/><path d="M6 6V4.5h10V6"/></svg></span><span class="cb-tx"><b>Wallets and Web3</b><span class="cb-one">Self-custody on seven chains, token studio</span></span><span class="cb-more" aria-hidden="true">Self-custody wallet on seven chains · import from MetaMask, Phantom and Trust · WalletConnect · Chrome extension · Contract Studio for EVM, Solana and Sui tokens</span></a></li>
+    <li class="cb-t" style="--i:4"><a href="work.html#vendreel"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path class="ca-5" d="m16 10.5 5-3v9l-5-3z"/></svg></span><span class="cb-tx"><b>AI media studio</b><span class="cb-one">31 studios, voiceover in 29 languages</span></span><span class="cb-more" aria-hidden="true">31 creation studios: images, banners, 3D models exported as .glb, intros, explainers, AI presenters, websites · voice in 29 languages</span></a></li>
+    <li class="cb-t" style="--i:5"><a href="work.html#vendreel"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5z"/><path class="ca-6" d="M6.5 11v4.5c1.5 1.4 3.4 2 5.5 2s4-.6 5.5-2V11"/></svg></span><span class="cb-tx"><b>Education content</b><span class="cb-one">A PDF becomes an interactive lesson</span></span><span class="cb-more" aria-hidden="true">A teacher's PDF becomes an interactive lesson with quiz, voice and a 3D model per part · presentations exported to PowerPoint, Word and PDF</span></a></li>
+    <li class="cb-t" style="--i:6"><a href="work.html#omnix"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path class="ca-7" d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span><span class="cb-tx"><b>Apps built by voice</b><span class="cb-one">Speak or gesture, watch code and preview</span></span><span class="cb-more" aria-hidden="true">OMNIX Studio: speak or use hand gestures, then watch the code, tests and a live preview · stop it any time · design review, headless QA, team chat, one-click publish</span></a></li>
+    <li class="cb-t" style="--i:7"><a href="work.html#omnix"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6" rx="1.6"/><rect x="4" y="14" width="16" height="6" rx="1.6"/><path class="ca-8" d="M8 7h.01M8 17h.01"/><path d="M12 7h5M12 17h5"/></svg></span><span class="cb-tx"><b>Infrastructure that heals</b><span class="cb-one">Failover, self-repair, cost metering</span></span><span class="cb-more" aria-hidden="true">Three servers with a warm standby and DNS failover · diagnose, patch, deploy, verify and roll back on its own · cost metering on every model call</span></a></li>
+    <li class="cb-t" style="--i:8"><a href="#about"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 8h18"/><path class="ca-9" d="M7 11.5h4M7 14h7"/><path d="M9 20.5h6M12 17v3.5"/></svg></span><span class="cb-tx"><b>Desktop apps for Windows</b><span class="cb-one">C# and VB.NET tools since 2017</span></span><span class="cb-more" aria-hidden="true">Freelance tools since 2017 in C# and VB.NET: WinForms and WPF-style desktop apps, data entry, reports and automation for small businesses</span></a></li>
+    <li class="cb-t" style="--i:9"><a href="work.html#formion"><span class="cb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M10 20V5M15 20v-8M20 20v-4"/><path class="ca-10" d="M3 8.5 9 4l5 6 7-5"/></svg></span><span class="cb-tx"><b>Research &amp; measurement</b><span class="cb-one">Pre-registered tests, walk-forward, CIs</span></span><span class="cb-more" aria-hidden="true">Pre-registered tests · walk-forward selection · bootstrap confidence intervals · segment maps by side and regime · self-learning loops that retrain on new days</span></a></li>
+  </ul>
+</section>
+
+<section class="ot" id="open-source" aria-labelledby="ot-h">
+  <header class="sec-h ot-h">
+    <div>
+      <p class="kicker rv"><span>03</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open source</p>
+      <h2 id="ot-h" class="h2">I publish the parts that can be <em>proven.</em></h2>
+    </div>
+    <a class="go ot-all" href="opensource.html">All 21 projects<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></a>
+  </header>
+  <ul class="ot-grid ot-grid-f" data-n="6">
+    <li class="ot-c rv" style="--i:0">
+      <p class="ot-shot"><img src="img/oss-market-terminal-800.webp" srcset="img/oss-market-terminal-800.webp 800w, img/oss-market-terminal-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="market-terminal: liquidity heatmap, footprint, DOM ladder and liquidation tape on live data" loading="lazy" decoding="async"></p>
+      <p class="ot-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><b>market-terminal</b><span class="ot-from">from Formion</span></p>
+      <p class="ot-l">Three live order books in a Web Worker and a Bookmap-style heatmap, all in the browser.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>112 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~98 % coverage</li></ul>
+      <p class="ot-links"><a href="https://stanisic-dev.github.io/market-terminal/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/market-terminal" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+    </li>
+    <li class="ot-c rv" style="--i:1">
+      <p class="ot-shot"><img src="img/oss-app-forge-800.webp" srcset="img/oss-app-forge-800.webp 800w, img/oss-app-forge-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="app-forge workspace: the agent plan, file diffs and the live preview" loading="lazy" decoding="async"></p>
+      <p class="ot-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><b>app-forge</b><span class="ot-from">from OMNIX</span></p>
+      <p class="ot-l">Describe an app; an agent plans it, writes the files, runs checks and shows a live preview.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>88 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~98 % coverage</li></ul>
+      <p class="ot-links"><a href="https://stanisic-dev.github.io/app-forge/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/app-forge" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+    </li>
+    <li class="ot-c rv" style="--i:2">
+      <p class="ot-shot"><img src="img/oss-self-healing-lab-800.webp" srcset="img/oss-self-healing-lab-800.webp 800w, img/oss-self-healing-lab-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="self-healing-lab replay: injected faults, operator actions and verified recoveries" loading="lazy" decoding="async"></p>
+      <p class="ot-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><b>self-healing-lab</b><span class="ot-from">from OMNIX</span></p>
+      <p class="ot-l">A chaos service breaks a small shop; an operator fixes it, verifies and writes the postmortem.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3572a5"></i>Python</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>94 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>85 % coverage gate</li></ul>
+      <p class="ot-links"><a href="https://stanisic-dev.github.io/self-healing-lab/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/self-healing-lab" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+    </li>
+    <li class="ot-c rv" style="--i:3">
+      <p class="ot-shot"><img src="img/oss-quant-lab-800.webp" srcset="img/oss-quant-lab-800.webp 800w, img/oss-quant-lab-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="quant-lab report: a sweep that wins in sample and fails on the holdout" loading="lazy" decoding="async"></p>
+      <p class="ot-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><b>quant-lab</b><span class="ot-from">from Formion</span></p>
+      <p class="ot-l">Backtesting that shows when a result is not real. Rust engine at ~10.5 M events/s.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#dea584"></i>Rust</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-a" d="M13 3 5.5 13.5H11L10 21l7.5-10.5H12z"/></svg>~10.5 M events/s</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~94 % coverage</li></ul>
+      <p class="ot-links"><a href="https://stanisic-dev.github.io/quant-lab/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/quant-lab" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+    </li>
+    <li class="ot-c rv" style="--i:4">
+      <p class="ot-shot"><img src="img/oss-chain-indexer-800.webp" srcset="img/oss-chain-indexer-800.webp 800w, img/oss-chain-indexer-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="chain-indexer token page: candles built from swaps, whale feed and holders on Base" loading="lazy" decoding="async"></p>
+      <p class="ot-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><b>chain-indexer</b><span class="ot-from">from Formion</span></p>
+      <p class="ot-l">A reorg-safe EVM indexer with REST + GraphQL and a token dashboard on real Base data.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>86 + 87 Solidity tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>100 % contract coverage</li></ul>
+      <p class="ot-links"><a href="https://stanisic-dev.github.io/chain-indexer/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/chain-indexer" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+    </li>
+    <li class="ot-c rv" style="--i:5">
+      <p class="ot-shot"><img src="img/oss-creative-forge-800.webp" srcset="img/oss-creative-forge-800.webp 800w, img/oss-creative-forge-1600.webp 1600w" sizes="(max-width:599px) 92vw, (max-width:899px) 46vw, (max-width:1520px) 31vw, 470px" width="800" height="500" alt="creative-forge studio: brand kit, template and every size rendered live" loading="lazy" decoding="async"></p>
+      <p class="ot-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><b>creative-forge</b><span class="ot-from">from Vendreel</span></p>
+      <p class="ot-l">Brand kit + template + CSV in, every social size out, pixel-identical in browser and server.</p>
+      <ul class="rmeta"><li class="rm-lang"><i style="--lc:#3178c6"></i>TypeScript</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5.2L4.8 18a1.8 1.8 0 0 0 1.6 2.6h11.2a1.8 1.8 0 0 0 1.6-2.6L14 8.7V3.5"/><path class="ic-a" d="M7.3 14.5h9.4"/></svg>187 unit tests</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path class="ic-a" d="m12 16 3.6-4.6"/><circle cx="12" cy="16" r="1.3"/></svg>~98 % coverage</li></ul>
+      <p class="ot-links"><a href="https://stanisic-dev.github.io/creative-forge/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="ic-a" d="m10.2 8.8 5 3.2-5 3.2z"/></svg>Live demo<span class="sr"> (opens in a new tab)</span></a><a href="https://github.com/stanisic-dev/creative-forge" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+    </li>
+  </ul>
+</section>
+
+<section class="about" id="about" aria-labelledby="ab-h">
+  <header class="sec-h">
+    <p class="kicker rv" id="ab-h"><span>04</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</p>
+  </header>
+  <p class="about-big" data-words>I like owning a feature from the first sketch to the night it breaks in production, and then measuring whether it actually works.</p>
+  <ul class="hw" aria-label="How I work">
+    <li class="hw-c rv" style="--i:0"><svg class="hw-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5M8 10.5h5M10.5 8v5"/></svg><b>Research first, then the product.</b><span>Strategies and models are pre-registered and get a confidence interval before anyone sees them.</span></li>
+    <li class="hw-c rv" style="--i:1"><svg class="hw-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18h5M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></svg><b>New ideas, shipped fast.</b><span>Four products taken from an idea to production, each with real users.</span></li>
+    <li class="hw-c rv" style="--i:2"><svg class="hw-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4.5h-4.5"/><path d="m9 12 2 2 4-4"/></svg><b>I stay on a problem until it is solved.</b><span>Self-healing infrastructure that patches, deploys and verifies, and audit loops that run until nothing is left open.</span></li>
+    <li class="hw-c rv" style="--i:3"><svg class="hw-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3 19c.6-3 2.6-4.5 5-4.5s4.4 1.5 5 4.5M14 14.6c2.6-.4 4.6 1 5.3 4.4"/></svg><b>I build with people.</b><span>Co-founder at Vendreel, support desks answered straight from Telegram, team rooms in OMNIX Studio.</span></li>
+  </ul>
+  <div class="stk" aria-labelledby="stk-h">
+    <p class="kicker rv" id="stk-h"><span>Stack</span><svg class="kic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>What runs in my code</p>
+    <ul class="stk-g"><li class="stk-c rv" style="--i:0"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg></span><b>Languages</b><ul><li>TypeScript</li><li>Python</li><li>JavaScript</li><li>Solidity</li><li>Move</li><li>SQL</li><li>Bash</li><li>C#</li><li>VB.NET</li><li>PHP</li><li>HTML / CSS</li></ul></li><li class="stk-c rv" style="--i:1"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><b>Frameworks</b><ul><li>Next.js</li><li>React</li><li>Node.js</li><li>Vite</li><li>Tailwind CSS</li><li>FastAPI</li><li>Prisma</li><li>Drizzle ORM</li><li>NextAuth</li><li>Socket.IO</li></ul></li><li class="stk-c rv" style="--i:2"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="2.8"/><path d="M4.5 6v12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V6M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg></span><b>Data</b><ul><li>PostgreSQL</li><li>SQLite</li><li>SQLAlchemy</li><li>pandas</li><li>NumPy</li><li>REST</li><li>WebSocket</li><li>job queues</li></ul></li><li class="stk-c rv" style="--i:3"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7 1.7-5.7 1.8L12 18l-1.8-5.5L4.5 10.7 10.2 9z"/></svg></span><b>AI / ML</b><ul><li>Claude &amp; OpenAI APIs</li><li>agents with tool use</li><li>model routing</li><li>scikit-learn</li><li>walk-forward tests</li><li>OpenRouter</li><li>RAG</li></ul></li><li class="stk-c rv" style="--i:4"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6" rx="1.6"/><rect x="4" y="14" width="16" height="6" rx="1.6"/><path d="M8 7h.01M8 17h.01"/></svg></span><b>Infra</b><ul><li>Linux</li><li>systemd</li><li>nginx</li><li>Docker</li><li>PM2</li><li>Cloudflare</li><li>GitHub Actions</li><li>failover</li></ul></li><li class="stk-c rv" style="--i:5"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 7.5 16 10v4l-4 2.5L8 14v-4z"/></svg></span><b>Web3</b><ul><li>Solidity</li><li>Foundry</li><li>OpenZeppelin</li><li>EVM chains</li><li>Solana</li><li>Sui Move</li><li>WalletConnect</li><li>Hyperliquid</li><li>ccxt</li></ul></li><li class="stk-c rv" style="--i:6"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10.5 5-3v9l-5-3z"/></svg></span><b>Media</b><ul><li>ffmpeg</li><li>headless Chrome</li><li>Three.js / WebGL</li><li>MediaPipe</li><li>canvas</li><li>ElevenLabs voice</li></ul></li><li class="stk-c rv" style="--i:7"><span class="stk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><b>Testing &amp; QA</b><ul><li>Playwright</li><li>axe-core</li><li>node:test</li><li>Foundry tests</li><li>invariant checks</li><li>CI</li></ul></li></ul>
+  </div>
+  <div class="about-grid">
+    <ul class="facts">
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><b>Belgrade, Serbia</b><span>CET</span></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.4 3.4 2 5.5 2s4-.6 5.5-2V11"/></svg><b>Software engineering</b><span>Studied software engineering and programming, graduated 2016</span></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg><b>Freelance since 2017</b><span>Windows desktop apps (C#, VB.NET), websites, bots, automation, AI video</span></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.5 8.5h3.8a1.9 1.9 0 0 1 0 3.8H9.5m0 0h4.3a1.9 1.9 0 0 1 0 3.8H9.5zm0-3.8v-1M11 7v1.5m0 7V17"/></svg><b>In crypto since 2016 · own trading systems since 2018</b><span>Exchanges, derivatives, on-chain · the foundation of Formion</span></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M8.5 4v2c0 4-2 7-4.5 8.5M6 10c1 2 3 3.5 6 4.5M13.5 20l3.8-9 3.7 9m-6.3-2.8h5.2"/></svg><b>Serbian and English</b><span>Native · I work in English every day</span></li>
+      <li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg><b>Python and TypeScript</b><span>Daily languages · plus C#, VB.NET, Solidity, SQL</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact night" id="contact" aria-labelledby="ct-h">
+  <div class="ct-orb" aria-hidden="true"><i></i><i></i><i></i></div>
+  <h2 id="ct-h" class="ct-h"><span class="ln"><span>Got something hard</span></span><span class="ln"><span>to build? <em>Let's talk.</em></span></span></h2>
+  <a class="mail" href="mailto:stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path class="ic-a" d="m3.5 7 8.5 6 8.5-6"/></svg>stanisic.dev@gmail.com</a>
+  <div class="ct-cta">
+    <button class="btn btn-ghost" type="button" data-copy="stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg>Copy email</button>
+    <a class="btn btn-hot" href="mailto:stanisic.dev@gmail.com?subject=CV%20request%20%E2%80%94%20stanisic.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M9.8 13h5.4M9.8 16.4h3.6"/></svg>Request my CV</a>
+    <a class="btn btn-ghost" href="https://github.com/stanisic-dev" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+  </div>
+  <p class="ct-note">I answer within a day. The CV comes by email, so it never sits on a public page.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <p class="foot-word"><svg class="brand-mark2 foot-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg><span>Stanišić<em>.dev</em></span></p>
+      <p>Product engineer. Belgrade, Serbia.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>Work</p>
+      <a href="work.html#vendreel"><img class="fl-logo" src="img/logo-vendreel.png" alt="" width="20" height="20" loading="lazy">Vendreel</a><a href="work.html#formion"><img class="fl-logo" src="img/logo-formion.png" alt="" width="20" height="20" loading="lazy">Formion</a><a href="work.html#betgenius"><img class="fl-logo" src="img/logo-betgenius.png" alt="" width="20" height="20" loading="lazy">BetGenius</a><a href="work.html#omnix"><img class="fl-logo" src="img/logo-omnix.svg" alt="" width="20" height="20" loading="lazy">OMNIX</a>
+    </nav>
+    <nav class="foot-nav" aria-label="More">
+      <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.5" cy="12" r="1.5"/></svg>More</p>
+      <a href="#build"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 13.5v7M13.5 17h7"/></svg>What I build</a><a href="opensource.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a><a href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg>Gallery</a><a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Contact</a>
+    </nav>
+    <div class="foot-nav">
+      <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14"/><path d="m21 3-7 18-4-7-7-4z"/></svg>Reach me</p>
+      <a href="mailto:stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email</a>
+      <a href="https://github.com/stanisic-dev" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-5.5-2.5M15 21v-3.2c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6.2 0C6.6 3.1 5.6 3.4 5.6 3.4a4.3 4.3 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 9.8c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+      <a href="mailto:stanisic.dev@gmail.com?subject=CV%20request%20%E2%80%94%20stanisic.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4"/></svg>Request CV</a>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Stanišić</span>
+    <span>Hand-built: plain JavaScript, Three.js on capable desktops. No trackers, no cookies.</span>
+    <a class="to-top" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-5.5 5.5M12 5l5.5 5.5"/></svg>Back to top</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="home.js?v=1"></script>
+<script type="module" src="r5.js?v=7"></script>
+<script>addEventListener("load",function(){var f=function(){var s=document.createElement("script");s.src="chat.js?v=10";document.body.appendChild(s)};"requestIdleCallback"in window?requestIdleCallback(f,{timeout:4000}):setTimeout(f,2500)})</script>
+</body>
+</html>
