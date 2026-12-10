@@ -471,5 +471,27 @@
   "download": "https://github.com/stanisic-dev/media-batch/releases/latest",
   "formats": ".exe",
   "release": "v1.0.0"
+ },
+ {
+  "id": "ritmo",
+  "name": "ritmo",
+  "from": "Vendreel",
+  "lang": "JavaScript",
+  "color": "#f1e05a",
+  "tests": 80,
+  "coverage": "~99 %",
+  "ci": "Node 22 & 24",
+  "license": "MIT",
+  "line": "Music discovery from official public APIs. No downloading.",
+  "desc": "Deezer charts, new releases, search and artist pages with the 30-second previews the APIs provide, plus iTunes Search. Favourites stay in your browser; six languages, five themes, installable PWA.",
+  "extras": [
+   "Deezer API",
+   "iTunes Search",
+   "PWA"
+  ],
+  "github": "https://github.com/stanisic-dev/ritmo",
+  "demo": "https://stanisic-dev.github.io/ritmo/",
+  "featured": false,
+  "kind": "library"
  }
 ]

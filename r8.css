@@ -1,7 +1,8 @@
 /* round 8/9: open-source repos (6 on the landing, 12 on opensource.html) — 6-card grids and lazy live demos */
 @media (min-width:600px) and (max-width:899px){
-  .ot-grid[data-n="6"],.rgrid[data-n="6"],.rgrid[data-n="12"]{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .ot-grid[data-n="6"]>li,.rgrid[data-n="6"]>li,.rgrid[data-n="12"]>li{grid-column:auto!important}
+  .ot-grid[data-n="6"],.rgrid[data-n="6"],.rgrid[data-n="12"],.rgrid[data-n="13"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ot-grid[data-n="6"]>li,.rgrid[data-n="6"]>li,.rgrid[data-n="12"]>li,.rgrid[data-n="13"]>li{grid-column:auto!important}
+  .rgrid[data-n="13"]>li:last-child{grid-column:1/-1!important}
 }
 .osx .links{flex-wrap:wrap;gap:10px 18px}
 .osx-f{margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
