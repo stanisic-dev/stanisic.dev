@@ -146,6 +146,31 @@
   "e2e": 23
  },
  {
+  "id": "space-planner",
+  "name": "space-planner",
+  "kind": "flagship",
+  "from": "Vendreel",
+  "lang": "TypeScript",
+  "color": "#3178c6",
+  "tests": 119,
+  "coverage": "~99 %",
+  "ci": "Node 22 & 24",
+  "license": "MIT",
+  "line": "A to-scale 3D room planner in the browser.",
+  "desc": "Draw a floor plan in real metres with snapping and typed lengths, add doors and windows, furnish it with parametric pieces that warn about overlaps and blocked door swings, then orbit or walk through it in Three.js under day, evening or night light. Share links, .glb import and a turntable video.",
+  "extras": [
+   "Three.js",
+   "WebGL",
+   "Vite",
+   "Playwright"
+  ],
+  "github": "https://github.com/stanisic-dev/space-planner",
+  "image": "img/oss-space-planner-800.webp",
+  "featured": true,
+  "demo": "https://stanisic-dev.github.io/space-planner/",
+  "e2e": 7
+ },
+ {
   "id": "fair-odds",
   "name": "fair-odds",
   "from": "BetGenius",

@@ -47,3 +47,17 @@
 .rc-fmt{margin:0;font:500 12px/1.4 var(--mono);color:var(--t3)}
 .rc-links a .sr{position:absolute!important}
 @media (prefers-reduced-motion:reduce){.os-gt .ic-a{animation:none}.rc-shot img,.ot-shot img{transition:none}}
+/* round 10: seven flagships = one wide featured card (space-planner) + two full rows of three */
+@media (min-width:900px){
+  .rgrid[data-n="7"]>li:first-child,.ot-grid[data-n="7"]>li:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-auto-rows:min-content;column-gap:clamp(20px,2.6vw,38px);row-gap:14px;align-content:start}
+  .rgrid[data-n="7"]>li:first-child>.rc-shot,.ot-grid[data-n="7"]>li:first-child>.ot-shot{grid-column:1;grid-row:1/span 8;margin:-8px 0 -8px -8px;align-self:start}
+  .rgrid[data-n="7"]>li:first-child>:not(.rc-shot):not(.ot-shot),.ot-grid[data-n="7"]>li:first-child>:not(.rc-shot):not(.ot-shot){grid-column:2;min-width:0}
+  .rgrid[data-n="7"]>li:first-child>.rc-l,.ot-grid[data-n="7"]>li:first-child>.ot-l{font-size:16px}
+  .rgrid[data-n="7"]>li:first-child>.rc-links,.ot-grid[data-n="7"]>li:first-child>.ot-links{margin-top:6px}
+  .rgrid[data-n="7"]>li:last-child,.ot-grid[data-n="7"]>li:last-child{grid-column:span 2}
+}
+@media (min-width:600px) and (max-width:899px){
+  .ot-grid[data-n="7"],.rgrid[data-n="7"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ot-grid[data-n="7"]>li,.rgrid[data-n="7"]>li{grid-column:auto!important}
+  .ot-grid[data-n="7"]>li:first-child,.rgrid[data-n="7"]>li:first-child{grid-column:1/-1!important}
+}
