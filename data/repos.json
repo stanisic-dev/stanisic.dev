@@ -518,5 +518,27 @@
   "demo": "https://stanisic-dev.github.io/ritmo/",
   "featured": false,
   "kind": "library"
+ },
+ {
+  "id": "anatomy-3d",
+  "name": "anatomy-3d",
+  "from": "Vendreel",
+  "lang": "JavaScript",
+  "color": "#f1e05a",
+  "tests": 70,
+  "coverage": "~99 %",
+  "ci": "Node 22 & 24",
+  "license": "MIT (code) · CC BY-SA 4.0 (models)",
+  "line": "Interactive 3D atlas of the whole human body.",
+  "desc": "4,711 structures from Z-Anatomy with Latin (Terminologia Anatomica), English and Serbian names, CT/MR-style slices that name the vertebra level, joints, muscle compartments, measuring and a quiz. A static site; notes stay in your browser.",
+  "extras": [
+   "Three.js",
+   "WebGL",
+   "Blender pipeline"
+  ],
+  "github": "https://github.com/stanisic-dev/anatomy-3d",
+  "demo": "https://stanisic-dev.github.io/anatomy-3d/",
+  "featured": false,
+  "kind": "library"
  }
 ]
