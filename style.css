@@ -151,9 +151,8 @@ svg{flex:none}
 .static .hx-world{background:var(--bgimg) center/cover no-repeat}
 .static .hx-world::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35))}
 .static .hx-l[data-s="1"]{--bgimg:url(world/vendreel-v1.webp)}
-.static .hx-l[data-s="2"]{--bgimg:url(world/formion-v1.webp)}
-.static .hx-l[data-s="3"]{--bgimg:url(world/betgenius-v1.webp)}
-.static .hx-l[data-s="4"]{--bgimg:url(world/omnix-v1.webp)}
+.static .hx-l[data-s="2"]{--bgimg:url(world/betgenius-v1.webp)}
+.static .hx-l[data-s="3"]{--bgimg:url(world/omnix-v1.webp)}
 .static .hx-intro{background:radial-gradient(60% 60% at 70% 50%,rgba(255,110,40,.22),transparent 70%),var(--bg)}
 .static .hx-card{display:none}
 .static .hx-outro{min-height:60vh}

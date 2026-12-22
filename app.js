@@ -17,20 +17,22 @@ if (!STATIC && document.querySelector(".hx:not(.hx-lite)")) {
 
 /* ---------- hero layers ---------- */
 const hx = $(".hx"), layers = $$(".hx-l"), worlds = $$(".hx-w"), rail = $$(".hx-rail li");
+// last stage index = the outro (intro 0, one stage per product, outro last)
+const LAST = layers.reduce((m, L) => Math.max(m, +L.dataset.s || 0), 0) || 5;
 function heroStage() {
   const r = hx.getBoundingClientRect(), span = hx.offsetHeight - innerHeight;
-  return Math.min(5, clamp(-r.top / Math.max(1, span)) * 5.35);
+  return Math.min(LAST, clamp(-r.top / Math.max(1, span)) * LAST * 1.07);
 }
 const lastV = new Map();
 function setStyle(el, k, v) { const key = el; let m = lastV.get(key); if (!m) lastV.set(key, (m = {})); if (m[k] !== v) { m[k] = v; el.style[k] = v; } }
 function heroFrame() {
   const s = heroStage();
-  hx.style.setProperty("--hx", (s / 5).toFixed(4));
+  hx.style.setProperty("--hx", (s / LAST).toFixed(4));
   layers.forEach((L) => {
     const i = +L.dataset.s;
     let vin, vout;
     if (i === 0) { vin = 1; vout = sm(0.3, 0.56, s); }
-    else if (i === 5) { vin = sm(4.8, 4.97, s); vout = 0; }
+    else if (i === LAST) { vin = sm(LAST - 0.2, LAST - 0.03, s); vout = 0; }
     else { vin = sm(i - 0.16, i + 0.02, s); vout = sm(i + 0.4, i + 0.56, s); }
     const v = vin * (1 - vout);
     setStyle(L, "opacity", v.toFixed(3));
@@ -40,7 +42,7 @@ function heroFrame() {
     const tgt = copy || L;
     if (i !== 0) setStyle(tgt, "transform", "translate3d(0," + y.toFixed(1) + "px,0)");
     else setStyle(L, "transform", "translate3d(0," + (-vout * 80).toFixed(1) + "px,0) scale(" + (1 - vout * 0.06).toFixed(3) + ")");
-    if (i >= 1 && i <= 4 && v > 0.01) {
+    if (i >= 1 && i <= LAST - 1 && v > 0.01) {
       const lt = clamp((s - (i - 0.16)) / 0.72);
       const a = L.querySelector(".hc-a"), b = L.querySelector(".hc-b");
       if (a) setStyle(a, "transform", "perspective(1200px) translate3d(" + ((1 - lt) * 90 - 30).toFixed(1) + "px," + ((0.5 - lt) * 70).toFixed(1) + "px,0) rotateY(" + ((1 - lt) * -22 + 4).toFixed(2) + "deg) rotateX(" + ((0.5 - lt) * 10).toFixed(2) + "deg) scale(" + (0.9 + lt * 0.12).toFixed(3) + ")");
@@ -54,7 +56,7 @@ function heroFrame() {
     setStyle(W, "opacity", (v * 0.62).toFixed(3));
     setStyle(W, "transform", "scale(" + (1.14 - lt * 0.12).toFixed(4) + ")");
   });
-  const cur = Math.min(4, Math.floor(s + 0.4));
+  const cur = Math.min(LAST - 1, Math.floor(s + 0.4));
   rail.forEach((li, k) => li.classList.toggle("on", k === cur));
 }
 

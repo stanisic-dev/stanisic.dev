@@ -1,4 +1,4 @@
-// stanisic.dev — hero: one particle field that flies through four worlds.
+// stanisic.dev — hero: one particle field that flies through three worlds.
 // Shapes are built once on the CPU (deterministic PRNG), the morph + fly-through runs in the vertex shader.
 import * as THREE from './vendor/three.module.min.js';
 
@@ -49,26 +49,6 @@ function lens(i) {
   // light cone coming out of the lens toward the viewer
   const a = R() * Math.PI * 2, t = Math.pow(R(), 1.6), rad = 0.6 + t * 2.8;
   return [Math.cos(a) * rad * R(), Math.sin(a) * rad * R(), 0.3 + t * 4.2];
-}
-
-// Formion: a candlestick skyline on a reflective grid floor, with a price line.
-const CANDLES = (() => { const c = []; let p = 0; for (let k = 0; k < 34; k++) { const o = p; p += gauss() * 0.42 + 0.05; const hi = Math.max(o, p) + Math.abs(gauss()) * 0.25, lo = Math.min(o, p) - Math.abs(gauss()) * 0.25; c.push([o, p, hi, lo]); } const mn = Math.min(...c.map(x => x[3])), mx = Math.max(...c.map(x => x[2])); return c.map(x => x.map(v => (v - mn) / (mx - mn) * 3.2 - 1.2)); })();
-function chart(i) {
-  const u = R();
-  if (u < 0.6) { // candles
-    const k = Math.floor(R() * CANDLES.length), [o, c, hi, lo] = CANDLES[k];
-    const x = -4.2 + k * (8.4 / (CANDLES.length - 1)), zz = rr(-0.08, 0.08) - 0.6;
-    if (R() < 0.8) { const y = rr(Math.min(o, c), Math.max(o, c) + 0.04); return [x + rr(-0.07, 0.07), y, zz]; }
-    return [x + gauss() * 0.006, rr(lo, hi), zz];
-  }
-  if (u < 0.88) { // floor grid
-    const gx = Math.round(rr(-6, 6) * 2) / 2, gz = rr(-6, 2.5);
-    return R() < 0.5 ? [gx + gauss() * 0.005, -1.75, gz] : [rr(-6, 6), -1.75, Math.round(gz * 2) / 2];
-  }
-  // price line hovering above the candles
-  const t = R(), k = t * (CANDLES.length - 1), k0 = Math.floor(k), f = k - k0;
-  const a = CANDLES[k0][1], b = CANDLES[Math.min(k0 + 1, CANDLES.length - 1)][1];
-  return [-4.2 + t * 8.4, a + (b - a) * f + 0.55, 0.2 + gauss() * 0.015];
 }
 
 // BetGenius: a night stadium — pitch lines, a bowl of stands, four floodlight masts, data grid in the air.
@@ -124,7 +104,7 @@ function core(i) {
 // Outro: the field opens into a wide starfield behind the text.
 function field(i) { return [rr(-9, 9), rr(-5.5, 5.5), rr(-8, -1)]; }
 
-const SHAPES = [sphere, lens, chart, stadium, core, field];
+const SHAPES = [sphere, lens, stadium, core, field];
 
 // ---------- geometry ----------
 const geo = new THREE.BufferGeometry();
@@ -140,7 +120,6 @@ geo.setAttribute('seed', new THREE.BufferAttribute(seed, 2));
 const PAL = [
   ['#ff6a2b', '#ffd2a1'],   // intro sphere: ember
   ['#ff7a1a', '#ffe2b8'],   // Vendreel: tungsten amber
-  ['#22e3d2', '#9b6bff'],   // Formion: teal / violet
   ['#d8ffe9', '#3fe08f'],   // BetGenius: floodlight white / pitch green
   ['#7af0ff', '#e9fbff'],   // OMNIX: cyan core
   ['#ffffff', '#ff9a5a'],   // outro: stars
@@ -154,7 +133,7 @@ const uni = {
   uHit: { value: new THREE.Vector3(99, 99, 0) }, uHitK: { value: 0 }, uMorph: { value: 0 },
 };
 const vs = `
-attribute vec3 p1; attribute vec3 p2; attribute vec3 p3; attribute vec3 p4; attribute vec3 p5; attribute vec2 seed;
+attribute vec3 p1; attribute vec3 p2; attribute vec3 p3; attribute vec3 p4; attribute vec2 seed;
 uniform float uStage, uTime, uSize, uPR, uHitK, uMorph; uniform vec2 uMouse; uniform vec3 uHit;
 uniform vec3 uA0, uA1, uB0, uB1;
 varying vec3 vCol; varying float vA;
@@ -171,7 +150,7 @@ vec3 intro(vec3 p){
   if (c < 2.0) return mix(cube, tor, f);
   return mix(tor, p, f);
 }
-vec3 pick(float k){ if(k<0.5) return intro(position); if(k<1.5) return p1; if(k<2.5) return p2; if(k<3.5) return p3; if(k<4.5) return p4; return p5; }
+vec3 pick(float k){ if(k<0.5) return intro(position); if(k<1.5) return p1; if(k<2.5) return p2; if(k<3.5) return p3; return p4; }
 vec3 swirl(vec3 p, float t){ float a = t*6.2831*0.35 + seed.x*6.2831; return vec3(sin(a+p.y*1.3), cos(a*1.1+p.z), sin(a*0.7+p.x*1.7)); }
 void main(){
   float k = floor(uStage); float f = uStage - k;
@@ -231,7 +210,7 @@ new ResizeObserver(size).observe(canvas);
 size();
 
 // ---------- scroll -> stage ----------
-// The pinned hero is split in 6 equal parts: intro, 4 worlds, outro. Everything else (text, backdrops, cards)
+// The pinned hero is split in 5 equal parts: intro, 3 worlds, outro. Everything else (text, backdrops, cards)
 // reads the same number from --hx so the canvas and the HTML never drift apart.
 let target = 0, stage = 0, visible = true, last = performance.now();
 const mouse = new THREE.Vector2(), mouseT = new THREE.Vector2();
@@ -239,7 +218,7 @@ function readScroll() {
   if (INTRO) { target = 0; return; }
   const r = pin.getBoundingClientRect(), span = pin.offsetHeight - innerHeight;
   const p = Math.min(1, Math.max(0, -r.top / Math.max(1, span)));
-  target = Math.min(5, p * 5.35); // 0..5, short hold at the end
+  target = Math.min(4, p * 4.28); // 0..4, short hold at the end
   root.style.setProperty('--hx', p.toFixed(4));
 }
 addEventListener('scroll', readScroll, { passive: true });
@@ -254,23 +233,23 @@ let lastMove = -1e9, hoverK = 0, morphT = 0;
 if (fine) addEventListener('pointermove', (e) => { ndc.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight * 2 - 1)); lastMove = performance.now(); }, { passive: true });
 
 // camera choreography per world: [x, y, z, lookY]
-const CAM = [[0, 0, 7.4, 0], [0.4, 0.1, 6.6, 0], [0, 0.9, 7.6, 0.2], [0, 2.0, 7.2, -0.3], [0, 0.4, 7.8, 0], [0, 0, 7, 0]];
+const CAM = [[0, 0, 7.4, 0], [0.4, 0.1, 6.6, 0], [0, 2.0, 7.2, -0.3], [0, 0.4, 7.8, 0], [0, 0, 7, 0]];
 function frame(now) {
   requestAnimationFrame(frame);
   const dt = Math.min(0.05, (now - last) / 1000); last = now;
   if (!visible || document.hidden) return;
   stage += (target - stage) * Math.min(1, dt * 5.5);
   if (Math.abs(target - stage) < 1e-4) stage = target;
-  uni.uStage.value = Math.min(4.9999, stage);
+  uni.uStage.value = Math.min(3.9999, stage);
   uni.uTime.value = now / 1000;
   mouse.lerp(mouseT, Math.min(1, dt * 3)); uni.uMouse.value.copy(mouse);
-  const k = Math.min(4, Math.floor(stage)), f = stage - k, m = Math.min(1, Math.max(0, (f - 0.45) / 0.55)), w = m * m * (3 - 2 * m);
+  const k = Math.min(3, Math.floor(stage)), f = stage - k, m = Math.min(1, Math.max(0, (f - 0.45) / 0.55)), w = m * m * (3 - 2 * m);
   uni.uA0.value.copy(PAL[k][0]); uni.uA1.value.copy(PAL[k][1]);
   uni.uB0.value.copy(PAL[k + 1][0]); uni.uB1.value.copy(PAL[k + 1][1]);
   const a = CAM[k], b = CAM[k + 1];
   // slow dolly while a world is held, plus a gentle orbit
   const hold = Math.min(1, f / 0.45);
-  const orbit = (k === 3 ? 0.2 : 0.11) * hold;
+  const orbit = (k === 2 ? 0.2 : 0.11) * hold;
   const z = (a[2] - hold * 0.9) * (1 - w) + b[2] * w;
   cam.position.set((a[0] + Math.sin(orbit) * 2.2) * (1 - w) + b[0] * w + mouse.x * 0.25, a[1] * (1 - w) + b[1] * w + mouse.y * 0.15, z);
   cam.lookAt(0, a[3] * (1 - w) + b[3] * w, 0);
@@ -278,7 +257,7 @@ function frame(now) {
   const off = k === 0 ? 1 - w : 0;
   pts.position.set(mobile ? 0 : 2.85 * off, mobile ? 2.95 * off : 0.15 * off, 0);
   pts.scale.setScalar(mobile ? 1 - 0.5 * off : 1);
-  pts.rotation.y = k === 0 ? Math.sin(now / 6000) * 0.5 * (1 - w) : k === 4 ? Math.sin(now / 7000) * 0.35 * hold * (1 - w) : 0;
+  pts.rotation.y = k === 0 ? Math.sin(now / 6000) * 0.5 * (1 - w) : k === 3 ? Math.sin(now / 7000) * 0.35 * hold * (1 - w) : 0;
   // morph clock runs only while the intro is on screen; hover only in the intro
   if (k === 0) morphT += dt * (1 - w) * 0.11;
   uni.uMorph.value = morphT;
