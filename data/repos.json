@@ -73,6 +73,32 @@
   "e2e": null
  },
  {
+  "id": "hookdrill",
+  "name": "hookdrill",
+  "kind": "flagship",
+  "from": null,
+  "lang": "Python",
+  "color": "#3572a5",
+  "tests": 316,
+  "coverage": null,
+  "license": "MIT",
+  "line": "A self-hosted webhook gateway.",
+  "desc": "A self-hosted webhook gateway and a tester for your receiver. It stores every webhook in Postgres before it answers, then forwards it until it gets through. Under a load test 1,091,705 webhooks went in and none was lost, compared id by id. Eleven failure drills kill workers, stop Redis and slow down the database on purpose.",
+  "extras": [
+   "FastAPI",
+   "Postgres",
+   "Redis Streams",
+   "Kafka protocol",
+   "Helm",
+   "React"
+  ],
+  "github": "https://github.com/stanisic-dev/hookdrill",
+  "image": "img/oss-hookdrill-800.webp",
+  "featured": true,
+  "demo": "https://hookdrill.vendreel.com",
+  "e2e": null
+ },
+ {
   "id": "quant-lab",
   "name": "quant-lab",
   "kind": "flagship",
