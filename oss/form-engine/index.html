@@ -33,7 +33,7 @@
   .grid2 { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; margin-top: 12px; }
   .scroll { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
-  th, td { padding: 6px 7px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th, td { padding: 6px 7px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; vertical-align: middle; }
   th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; }
   th.l, td.l { text-align: left; }
   tbody tr { cursor: pointer; }
@@ -67,7 +67,19 @@
   .pos { color: var(--good); } .neg { color: var(--bad); }
   footer { margin-top: 36px; color: var(--muted); font-size: 13px; }
   @media (max-width: 920px) { .grid2 { grid-template-columns: 1fr; } .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 520px) { main { padding: 22px 12px 40px; } h1 { font-size: 23px; } .stats { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) { main { padding: 22px 12px 40px; } h1 { font-size: 23px; } .stats { grid-template-columns: 1fr; } .leg { grid-template-columns: minmax(0, 1fr) auto; } .leg .when, .leg .why { grid-column: 1 / -1; } }
+  .tag.drop { white-space: normal; max-width: 100%; }
+  h2 { display: flex; align-items: center; gap: 8px; }
+  h2 svg { width: 18px; height: 18px; color: var(--accent); flex: none; }
+  .crest { width: 22px; height: 22px; object-fit: contain; flex: none; vertical-align: middle; border-radius: 5px; }
+  /* white crests need a dark tile on the light theme, black ones a light tile on the dark theme */
+  :root[data-theme="light"] .crest.l { background: #1f2a44; padding: 2px; }
+  :root[data-theme="dark"] .crest.d { background: #e6edf3; padding: 2px; }
+  td .tag { vertical-align: middle; }
+  .team { display: flex; align-items: center; gap: 8px; }
+  .legend .crest { width: 18px; height: 18px; margin-right: 5px; }
+  .leg .m .crest { margin: -3px 5px 0 0; }
+  .leg .m .crest + span + .dash { margin: 0 6px; }
 </style>
 </head>
 <body>
@@ -84,7 +96,7 @@
   <a href="https://github.com/stanisic-dev/form-engine">Python library</a> (<code>formengine export</code>); this page only draws it.
   <span id="through"></span></p>
 
-  <h2>League table and form</h2>
+  <h2><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5h12v9H2zM2 6.5h12M6 6.5v6"/></svg>League table and form</h2>
   <div class="controls">
     <label>League <select id="league"></select></label>
     <label>Season <select id="season"></select></label>
@@ -98,26 +110,26 @@
     </div>
   </div>
 
-  <h2 id="tickettitle">Ticket</h2>
+  <h2><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5h12v2a1.5 1.5 0 0 0 0 3v2H2v-2a1.5 1.5 0 0 0 0-3zM9.5 5v6"/></svg><span id="tickettitle">Ticket</span></h2>
   <p class="sub" id="ticketsub"></p>
   <div class="ticket" id="ticket"></div>
 
-  <h2>Measured result</h2>
+  <h2><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="2.5"/></svg>Measured result</h2>
   <p class="sub" id="measuredsub"></p>
   <div class="stats" id="stats"></div>
 
-  <h2>What the filter does over time</h2>
+  <h2><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13.5h12M2.5 10 6 6.5l2.5 2L13.5 3"/></svg>What the filter does over time</h2>
   <p class="sub">Cumulative hit rate minus cumulative break-even (the average of 1 / price), month by month. Above zero, the picks win more often than their prices need; below zero, they do not. The filter decides each day using only picks settled before that day.</p>
   <div class="card">
     <svg class="chart" id="wfchart" viewBox="0 0 1000 300" role="img" aria-label="Walk-forward hit rate against break-even"></svg>
     <div class="legend"><span><i style="background:var(--muted)"></i>all picks</span><span><i style="background:var(--accent)"></i>kept by the filter</span><span><i style="background:var(--violet)"></i>monthly picks (bars, right axis)</span></div>
   </div>
 
-  <h2>What the filter has learned so far</h2>
+  <h2><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h12l-4.5 5.5V13l-3 1.5v-6z"/></svg>What the filter has learned so far</h2>
   <p class="sub">Each segment's hit rate against its own break-even, the shrunk estimate (pulled towards the overall rate by 20 pseudo-picks) and the posterior probability that it really is below break-even. A segment with at least 40 picks and P ≥ 0.90 is dropped.</p>
   <div class="card scroll"><table id="segments"></table></div>
 
-  <footer>Prices are the pre-match market average from football-data.co.uk. Double-chance prices are built from the 1X2 prices, because the source has no double-chance market. Measured on past data, single picks, flat stakes. This is a research tool, not betting advice.</footer>
+  <footer>Prices are the pre-match market average from football-data.co.uk. Double-chance prices are built from the 1X2 prices, because the source has no double-chance market. Measured on past data, single picks, flat stakes. This is a research tool, not betting advice. Club crests are trademarks of their clubs, shown only to identify the teams.</footer>
 </main>
 
 <script type="module">
@@ -132,6 +144,8 @@ const pct = (x, d = 1) => `${(x * 100).toFixed(d)}%`;
 const spct = (x, d = 1) => `${x >= 0 ? "+" : "−"}${Math.abs(x * 100).toFixed(d)}%`;
 const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const crests = await (await fetch("crests.json")).json();
+const crest = (team) => { const c = crests[team]; return c ? `<img class="crest ${c[1] || ""}" src="crests/${c[0]}.webp" alt="" width="22" height="22" loading="lazy" decoding="async">` : ""; };
 const css = (v) => getComputedStyle(root).getPropertyValue(v).trim();
 const ICON = {
   check: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>',
@@ -168,7 +182,7 @@ function drawTable() {
   $("table").innerHTML = `<thead><tr><th>#</th><th class="l">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>Goals</th><th>Pts</th><th>Home</th><th>Away</th><th>Form</th><th class="l">Status</th></tr></thead><tbody>${t.rows.map((r) => {
     const si = selected.indexOf(r.team);
     const tags = [r.status ? `<span class="tag ${r.status}">${r.status === "strong" ? ICON.shield : ICON.warn}${r.status}</span>` : "", r.home_strong ? '<span class="tag" title="strong at home">H</span>' : "", r.away_strong ? '<span class="tag" title="strong away">A</span>' : ""].join(" ");
-    return `<tr data-team="${esc(r.team)}" class="${si >= 0 ? "sel" : ""}" style="${si >= 0 ? `--sel:var(${COLORS[si % COLORS.length]})` : ""}"><td>${r.pos}</td><td class="l">${esc(r.team)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}:${r.ga}</td><td><b>${r.pts}</b></td><td>${rec(r.home)}</td><td>${rec(r.away)}</td><td>${r.form.toFixed(0)}<span class="bar"><i style="width:${r.form}%"></i></span></td><td class="l">${tags}</td></tr>`;
+    return `<tr data-team="${esc(r.team)}" class="${si >= 0 ? "sel" : ""}" style="${si >= 0 ? `--sel:var(${COLORS[si % COLORS.length]})` : ""}"><td>${r.pos}</td><td class="l"><span class="team">${crest(r.team)}${esc(r.team)}</span></td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}:${r.ga}</td><td><b>${r.pts}</b></td><td>${rec(r.home)}</td><td>${rec(r.away)}</td><td>${r.form.toFixed(0)}<span class="bar"><i style="width:${r.form}%"></i></span></td><td class="l">${tags}</td></tr>`;
   }).join("")}</tbody>`;
   $("table").querySelectorAll("tbody tr").forEach((tr) => tr.onclick = () => {
     const team = tr.dataset.team;
@@ -180,7 +194,9 @@ function drawTable() {
 function drawForm() {
   const key = `${$("league").value}_${$("season").value}`;
   const series = data.form[key] || {};
-  const W = 520, H = 300, L = 36, R = 10, T = 12, B = 28;
+  // beside the table the chart is tall, so the card has no empty half; below it, it is wide
+  const W = 520, H = matchMedia("(max-width: 920px)").matches ? 300 : 790, L = 36, R = 10, T = 12, B = 28;
+  $("formchart").setAttribute("viewBox", `0 0 ${W} ${H}`);
   const n = Math.max(1, ...selected.map((s) => (series[s] || []).length));
   const x = (i) => L + (i / Math.max(1, n - 1)) * (W - L - R);
   const y = (v) => T + (1 - v / 100) * (H - T - B);
@@ -196,9 +212,10 @@ function drawForm() {
     s += `<circle cx="${x(pts.length - 1)}" cy="${y(last[1])}" r="3.5" fill="${col}"/>`;
   });
   $("formchart").innerHTML = s;
-  $("formlegend").innerHTML = selected.map((t, k) => `<span><i style="background:var(${COLORS[k % COLORS.length]})"></i>${esc(t)}</span>`).join("");
+  $("formlegend").innerHTML = selected.map((t, k) => `<span><i style="background:var(${COLORS[k % COLORS.length]})"></i>${crest(t)}${esc(t)}</span>`).join("");
 }
 
+matchMedia("(max-width: 920px)").addEventListener("change", drawForm);
 $("league").onchange = () => { selected = []; drawTable(); drawForm(); };
 $("season").onchange = () => { selected = []; drawTable(); drawForm(); };
 $("league").value = "E0";
@@ -214,7 +231,7 @@ const order = [...tk.picks].sort((a, b) => (b.on_ticket - a.on_ticket) || (b.kep
 $("ticket").innerHTML = order.length ? order.map((p) => {
   const res = p.won === null ? `<span class="tag">${ICON.clock}open</span>` : p.won ? `<span class="tag won">${ICON.check}won ${p.score}</span>` : `<span class="tag lost">${ICON.cross}lost ${p.score}</span>`;
   const state = p.on_ticket ? `<span class="tag strong">${ICON.ticket}on ticket</span>` : p.kept ? `<span class="tag">${ICON.list}kept</span>` : `<span class="tag drop">${ICON.filter}dropped: ${esc(p.dropped_by.join(", "))}</span>`;
-  return `<div class="leg ${p.kept ? "" : "off"}"><span class="when">${fmtDate(p.date)} · ${esc(data.leagues[p.league].name)}</span><span class="m">${esc(p.home)} – ${esc(p.away)}</span><span class="bet">${p.bet} @ ${p.odds.toFixed(2)}</span><span class="why">${esc(p.team)}: ${esc(p.reason)}, form ${p.form.toFixed(0)} &nbsp;${state} ${res}</span></div>`;
+  return `<div class="leg ${p.kept ? "" : "off"}"><span class="when">${fmtDate(p.date)} · ${esc(data.leagues[p.league].name)}</span><span class="m">${crest(p.home)}<span>${esc(p.home)}</span><span class="dash">–</span>${crest(p.away)}<span>${esc(p.away)}</span></span><span class="bet">${p.bet} @ ${p.odds.toFixed(2)}</span><span class="why">${esc(p.team)}: ${esc(p.reason)}, form ${p.form.toFixed(0)} &nbsp;${state} ${res}</span></div>`;
 }).join("") : '<p class="note">No fixture passed the rules.</p>';
 
 // ── measured ───────────────────────────────────────────────
