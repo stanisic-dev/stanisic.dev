@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>/\.html$/.test(location.pathname)&&history.replaceState(null,"",location.pathname.replace(/(index)?\.html$/,"")+location.search+location.hash)</script>
+<link rel="canonical" href="https://stanisic.dev/opensource">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Open source — Stanišić</title>
 <meta name="description" content="25 open-source projects on GitHub: 8 flagship apps with live demos (market-terminal, app-forge, self-healing-lab, hookdrill, quant-lab, chain-indexer, creative-forge, space-planner), 14 tested libraries and 3 desktop apps with Windows downloads.">
@@ -19,16 +21,16 @@
 <a class="skip" href="#main">Skip to the content</a>
 
 <header class="top" data-top>
-  <a class="brand" href="index.html" aria-label="Stanišić, home">
+  <a class="brand" href="./" aria-label="Stanišić, home">
     <svg class="brand-mark2" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg>
     <span class="brand-word">Stanišić</span>
   </a>
   <nav class="nav" aria-label="Main">
-    <a href="work.html" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg>Work</a>
-    <a href="opensource.html" aria-current="page" data-nav="oss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a>
-    <a href="gallery.html" data-nav="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Gallery</a>
-    <a href="index.html#about" data-nav="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a>
-    <a href="index.html#contact" class="nav-cta" data-nav="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contact</a>
+    <a href="work" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg>Work</a>
+    <a href="opensource" aria-current="page" data-nav="oss"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a>
+    <a href="gallery" data-nav="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Gallery</a>
+    <a href="./#about" data-nav="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a>
+    <a href="./#contact" class="nav-cta" data-nav="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contact</a>
   </nav>
   <button class="theme" type="button" aria-label="Switch to light theme" data-theme-toggle>
     <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
@@ -41,11 +43,11 @@
   <div class="dr-panel">
     <div class="dr-top"><span class="dr-word"><svg class="brand-mark2" viewBox="0 0 64 64" aria-hidden="true"><rect class="lg-box" x="3" y="3" width="58" height="58" rx="17" pathLength="1"/><path class="lg-s" pathLength="1" d="M44 19H26a7.5 7.5 0 0 0 0 15h12a7.5 7.5 0 0 1 0 15H20"/><circle class="lg-n" cx="44" cy="19" r="4"/><circle class="lg-n lg-n2" cx="20" cy="49" r="4"/></svg>Stanišić</span><button class="dr-x" type="button" aria-label="Close the menu" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <nav class="dr-nav" aria-label="Menu">
-      <a href="work.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg></span>Work<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
-      <a href="opensource.html" aria-current="page"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg></span>Open Source<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
-      <a href="gallery.html"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span>Gallery<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
-      <a href="index.html#about"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span>About<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
-      <a href="index.html#contact"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>Contact<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="work"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="1.6"/><path d="M8 20h8"/></svg></span>Work<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="opensource" aria-current="page"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg></span>Open Source<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="gallery"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="4.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span>Gallery<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="./#about"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span>About<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
+      <a href="./#contact"><span class="dr-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>Contact<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></i></a>
     </nav>
     <div class="dr-foot">
       <a class="dr-mail" href="mailto:stanisic.dev@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>stanisic.dev@gmail.com</a>
@@ -545,11 +547,11 @@
     </div>
     <nav class="foot-nav" aria-label="Footer">
       <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>Work</p>
-      <a href="work.html#vendreel"><img class="fl-logo" src="img/logo-vendreel.png" alt="" width="20" height="20" loading="lazy">Vendreel</a><a href="work.html#betgenius"><img class="fl-logo" src="img/logo-betgenius.png" alt="" width="20" height="20" loading="lazy">BetGenius</a><a href="work.html#omnix"><img class="fl-logo" src="img/logo-omnix.svg" alt="" width="20" height="20" loading="lazy">OMNIX</a>
+      <a href="work#vendreel"><img class="fl-logo" src="img/logo-vendreel.png" alt="" width="20" height="20" loading="lazy">Vendreel</a><a href="work#betgenius"><img class="fl-logo" src="img/logo-betgenius.png" alt="" width="20" height="20" loading="lazy">BetGenius</a><a href="work#omnix"><img class="fl-logo" src="img/logo-omnix.svg" alt="" width="20" height="20" loading="lazy">OMNIX</a>
     </nav>
     <nav class="foot-nav" aria-label="More">
       <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.5" cy="12" r="1.5"/></svg>More</p>
-      <a href="index.html#build"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 13.5v7M13.5 17h7"/></svg>What I build</a><a href="opensource.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a><a href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg>Gallery</a><a href="index.html#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a><a href="index.html#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Contact</a>
+      <a href="./#build"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 13.5v7M13.5 17h7"/></svg>What I build</a><a href="opensource"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>Open Source</a><a href="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg>Gallery</a><a href="./#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>About</a><a href="./#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Contact</a>
     </nav>
     <div class="foot-nav">
       <p class="fh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14"/><path d="m21 3-7 18-4-7-7-4z"/></svg>Reach me</p>
@@ -567,7 +569,7 @@
 <div class="toast" role="status" aria-live="polite" hidden></div>
 <script type="module" src="app.js?v=8"></script>
 <script type="module" src="r5.js?v=7"></script>
-<script>addEventListener("load",function(){var f=function(){var s=document.createElement("script");s.src="chat.js?v=12";document.body.appendChild(s)};"requestIdleCallback"in window?requestIdleCallback(f,{timeout:4000}):setTimeout(f,2500)})</script>
+<script>addEventListener("load",function(){var f=function(){var s=document.createElement("script");s.src="chat.js?v=13";document.body.appendChild(s)};"requestIdleCallback"in window?requestIdleCallback(f,{timeout:4000}):setTimeout(f,2500)})</script>
 <script src="oss8.js?v=1" defer></script>
 </body>
 </html>
